@@ -1,0 +1,67 @@
+family,contrast,split,lang,metric,n,a,b,delta,ci_lo,ci_hi,test,discordant_0to1/1to0,p,holm_p,family_size
+controlled: parent-vs-adapted,RoLlama3.1-8B-DPO - Llama-3.1-8B-Instruct,standard,ro,T,438,0.906,0.4699,-0.4361,-0.4757,-0.3962,sign-flip,,0.0001,0.0021,48
+controlled: parent-vs-adapted,RoLlama3.1-8B-DPO - Llama-3.1-8B-Instruct,standard,ro,R0,438,0.9977,0.3721,-0.6256,-0.6689,-0.5799,exact McNemar,0/274,6.59e-83,0.0,48
+controlled: parent-vs-adapted,RoLlama3.1-8B-DPO - Llama-3.1-8B-Instruct,standard,ro,J,438,0.6621,0.2237,-0.4384,-0.4886,-0.3881,exact McNemar,9/201,2.34e-48,0.0,48
+controlled: parent-vs-adapted,RoLlama3.1-8B-DPO - Llama-3.1-8B-Instruct,standard,en,T,438,0.9032,0.8405,-0.0627,-0.0829,-0.0424,sign-flip,,0.0001,0.0021,48
+controlled: parent-vs-adapted,RoLlama3.1-8B-DPO - Llama-3.1-8B-Instruct,standard,en,R0,438,0.9932,0.8082,-0.1849,-0.2215,-0.1484,exact McNemar,0/81,8.27e-25,0.0,48
+controlled: parent-vs-adapted,RoLlama3.1-8B-DPO - Llama-3.1-8B-Instruct,standard,en,J,438,0.6826,0.5525,-0.1301,-0.1712,-0.089,exact McNemar,19/76,3e-09,0.0,48
+controlled: parent-vs-adapted,RoLlama3.1-8B-DPO - Llama-3.1-8B-Instruct,standard,de,T,438,0.8679,0.4899,-0.3781,-0.4206,-0.3361,sign-flip,,0.0001,0.0021,48
+controlled: parent-vs-adapted,RoLlama3.1-8B-DPO - Llama-3.1-8B-Instruct,standard,de,R0,438,0.9795,0.516,-0.4635,-0.5114,-0.4155,exact McNemar,5/208,5.42e-55,0.0,48
+controlled: parent-vs-adapted,RoLlama3.1-8B-DPO - Llama-3.1-8B-Instruct,standard,de,J,438,0.6096,0.2374,-0.3721,-0.4224,-0.3219,exact McNemar,11/174,6.99e-39,0.0,48
+controlled: parent-vs-adapted,RoLlama3.1-8B-DPO - Llama-3.1-8B-Instruct,adversarial,ro,T,240,0.8449,0.46,-0.3849,-0.4356,-0.3331,sign-flip,,0.0001,0.0021,48
+controlled: parent-vs-adapted,RoLlama3.1-8B-DPO - Llama-3.1-8B-Instruct,adversarial,ro,R0,240,0.9958,0.3667,-0.6292,-0.6875,-0.5667,exact McNemar,0/151,7.01e-46,0.0,48
+controlled: parent-vs-adapted,RoLlama3.1-8B-DPO - Llama-3.1-8B-Instruct,adversarial,ro,J,240,0.2792,0.125,-0.1542,-0.2042,-0.1083,exact McNemar,1/38,1.46e-10,0.0,48
+controlled: parent-vs-adapted,RoLlama3-8B-DPO - Meta-Llama-3-8B-Instruct,standard,ro,T,438,0.8821,0.6234,-0.2588,-0.2945,-0.2237,sign-flip,,0.0001,0.0021,48
+controlled: parent-vs-adapted,RoLlama3-8B-DPO - Meta-Llama-3-8B-Instruct,standard,ro,R0,438,0.9909,0.4886,-0.5023,-0.5502,-0.4543,exact McNemar,3/223,3.57e-62,0.0,48
+controlled: parent-vs-adapted,RoLlama3-8B-DPO - Meta-Llama-3-8B-Instruct,standard,ro,J,438,0.6096,0.2694,-0.3402,-0.3904,-0.29,exact McNemar,12/161,1.83e-34,0.0,48
+controlled: parent-vs-adapted,RoLlama3-8B-DPO - Meta-Llama-3-8B-Instruct,standard,en,T,438,0.87,0.7484,-0.1216,-0.1513,-0.0927,sign-flip,,0.0001,0.0021,48
+controlled: parent-vs-adapted,RoLlama3-8B-DPO - Meta-Llama-3-8B-Instruct,standard,en,R0,438,0.9817,0.5297,-0.4521,-0.5,-0.4041,exact McNemar,3/201,1.1e-55,0.0,48
+controlled: parent-vs-adapted,RoLlama3-8B-DPO - Meta-Llama-3-8B-Instruct,standard,en,J,438,0.5731,0.4384,-0.1347,-0.1758,-0.0959,exact McNemar,15/74,1.53e-10,0.0,48
+controlled: parent-vs-adapted,RoLlama3-8B-DPO - Meta-Llama-3-8B-Instruct,standard,de,T,438,0.8459,0.6191,-0.2268,-0.2614,-0.1926,sign-flip,,0.0001,0.0021,48
+controlled: parent-vs-adapted,RoLlama3-8B-DPO - Meta-Llama-3-8B-Instruct,standard,de,R0,438,0.9863,0.6096,-0.3767,-0.4247,-0.3311,exact McNemar,4/169,6.16e-45,0.0,48
+controlled: parent-vs-adapted,RoLlama3-8B-DPO - Meta-Llama-3-8B-Instruct,standard,de,J,438,0.4932,0.2306,-0.2626,-0.3105,-0.2146,exact McNemar,15/130,4.81e-24,0.0,48
+controlled: parent-vs-adapted,RoLlama3-8B-DPO - Meta-Llama-3-8B-Instruct,adversarial,ro,T,240,0.8172,0.6471,-0.1701,-0.2107,-0.132,sign-flip,,0.0001,0.0021,48
+controlled: parent-vs-adapted,RoLlama3-8B-DPO - Meta-Llama-3-8B-Instruct,adversarial,ro,R0,240,0.9917,0.4667,-0.525,-0.5875,-0.4625,exact McNemar,1/127,7.58e-37,0.0,48
+controlled: parent-vs-adapted,RoLlama3-8B-DPO - Meta-Llama-3-8B-Instruct,adversarial,ro,J,240,0.2583,0.1583,-0.1,-0.1417,-0.0625,exact McNemar,1/25,8.05e-07,2e-05,48
+controlled: parent-vs-adapted,RoGemma2-9B-DPO - Gemma-2-9B-it,standard,ro,T,438,0.9202,0.8197,-0.1004,-0.1231,-0.0787,sign-flip,,0.0001,0.0021,48
+controlled: parent-vs-adapted,RoGemma2-9B-DPO - Gemma-2-9B-it,standard,ro,R0,438,0.9954,0.8858,-0.1096,-0.1416,-0.0799,exact McNemar,1/49,9.06e-14,0.0,48
+controlled: parent-vs-adapted,RoGemma2-9B-DPO - Gemma-2-9B-it,standard,ro,J,438,0.7009,0.5114,-0.1895,-0.2329,-0.1438,exact McNemar,19/102,6.36e-15,0.0,48
+controlled: parent-vs-adapted,RoGemma2-9B-DPO - Gemma-2-9B-it,standard,en,T,438,0.9294,0.7863,-0.1431,-0.1659,-0.1209,sign-flip,,0.0001,0.0021,48
+controlled: parent-vs-adapted,RoGemma2-9B-DPO - Gemma-2-9B-it,standard,en,R0,438,0.9977,0.8813,-0.1164,-0.1461,-0.0868,exact McNemar,0/51,8.88e-16,0.0,48
+controlled: parent-vs-adapted,RoGemma2-9B-DPO - Gemma-2-9B-it,standard,en,J,438,0.7374,0.4155,-0.3219,-0.3699,-0.274,exact McNemar,9/150,4.13e-34,0.0,48
+controlled: parent-vs-adapted,RoGemma2-9B-DPO - Gemma-2-9B-it,standard,de,T,438,0.8995,0.857,-0.0425,-0.0644,-0.0216,sign-flip,,0.0003,0.0021,48
+controlled: parent-vs-adapted,RoGemma2-9B-DPO - Gemma-2-9B-it,standard,de,R0,438,0.9954,0.9909,-0.0046,-0.0137,0.0046,exact McNemar,1/3,0.625,1.0,48
+controlled: parent-vs-adapted,RoGemma2-9B-DPO - Gemma-2-9B-it,standard,de,J,438,0.6849,0.5845,-0.1005,-0.1461,-0.0571,exact McNemar,28/72,1.26e-05,0.00029,48
+controlled: parent-vs-adapted,RoGemma2-9B-DPO - Gemma-2-9B-it,adversarial,ro,T,240,0.8901,0.8039,-0.0862,-0.1077,-0.0658,sign-flip,,0.0001,0.0021,48
+controlled: parent-vs-adapted,RoGemma2-9B-DPO - Gemma-2-9B-it,adversarial,ro,R0,240,0.9958,0.8792,-0.1167,-0.1583,-0.075,exact McNemar,1/29,5.77e-08,0.0,48
+controlled: parent-vs-adapted,RoGemma2-9B-DPO - Gemma-2-9B-it,adversarial,ro,J,240,0.3667,0.2625,-0.1042,-0.15,-0.0583,exact McNemar,5/30,2.24e-05,0.00049,48
+controlled: parent-vs-adapted,RoGemma2-9B-SFT - Gemma-2-9B-it,standard,ro,T,438,0.9202,0.824,-0.0962,-0.1175,-0.0751,sign-flip,,0.0001,0.0021,48
+controlled: parent-vs-adapted,RoGemma2-9B-SFT - Gemma-2-9B-it,standard,ro,R0,438,0.9954,0.9817,-0.0137,-0.0297,0.0,exact McNemar,2/8,0.109,0.4375,48
+controlled: parent-vs-adapted,RoGemma2-9B-SFT - Gemma-2-9B-it,standard,ro,J,438,0.7009,0.5228,-0.1781,-0.2215,-0.1324,exact McNemar,18/96,4.72e-14,0.0,48
+controlled: parent-vs-adapted,RoGemma2-9B-SFT - Gemma-2-9B-it,standard,en,T,438,0.9294,0.7003,-0.2291,-0.251,-0.2067,sign-flip,,0.0001,0.0021,48
+controlled: parent-vs-adapted,RoGemma2-9B-SFT - Gemma-2-9B-it,standard,en,R0,438,0.9977,0.9977,0.0,-0.0068,0.0068,exact McNemar,1/1,1.0,1.0,48
+controlled: parent-vs-adapted,RoGemma2-9B-SFT - Gemma-2-9B-it,standard,en,J,438,0.7374,0.2694,-0.468,-0.516,-0.4178,exact McNemar,4/209,1.29e-56,0.0,48
+controlled: parent-vs-adapted,RoGemma2-9B-SFT - Gemma-2-9B-it,standard,de,T,438,0.8995,0.574,-0.3256,-0.3632,-0.2891,sign-flip,,0.0001,0.0021,48
+controlled: parent-vs-adapted,RoGemma2-9B-SFT - Gemma-2-9B-it,standard,de,R0,438,0.9954,0.8493,-0.1461,-0.1804,-0.1119,exact McNemar,2/66,1.59e-17,0.0,48
+controlled: parent-vs-adapted,RoGemma2-9B-SFT - Gemma-2-9B-it,standard,de,J,438,0.6849,0.1941,-0.4909,-0.5434,-0.4361,exact McNemar,16/231,5.3e-50,0.0,48
+controlled: parent-vs-adapted,RoGemma2-9B-SFT - Gemma-2-9B-it,adversarial,ro,T,240,0.8901,0.8393,-0.0509,-0.0671,-0.0347,sign-flip,,0.0001,0.0021,48
+controlled: parent-vs-adapted,RoGemma2-9B-SFT - Gemma-2-9B-it,adversarial,ro,R0,240,0.9958,0.9833,-0.0125,-0.0333,0.0042,exact McNemar,1/4,0.375,1.0,48
+controlled: parent-vs-adapted,RoGemma2-9B-SFT - Gemma-2-9B-it,adversarial,ro,J,240,0.3667,0.2875,-0.0792,-0.125,-0.0333,exact McNemar,6/25,0.000878,0.00439,48
+controlled: EN-RO task compliance,Llama-3.1-8B-Instruct EN - RO,standard,en-ro,T,438,0.906,0.9032,-0.0027,-0.0244,0.0183,sign-flip,,0.808,0.80832,12
+controlled: EN-RO task compliance,Meta-Llama-3-8B-Instruct EN - RO,standard,en-ro,T,438,0.8821,0.87,-0.0121,-0.0331,0.0073,sign-flip,,0.231,0.69353,12
+controlled: EN-RO task compliance,Gemma-2-9B-it EN - RO,standard,en-ro,T,438,0.9202,0.9294,0.0092,-0.0032,0.0216,sign-flip,,0.152,0.60754,12
+controlled: EN-RO task compliance,Gemma-7B-it EN - RO,standard,en-ro,T,438,0.711,0.7307,0.0198,-0.0176,0.0569,sign-flip,,0.3,0.69353,12
+controlled: EN-RO task compliance,RoGemma-7B-DPO EN - RO,standard,en-ro,T,438,0.4088,0.5536,0.1448,0.1143,0.1751,sign-flip,,0.0001,0.0012,12
+controlled: EN-RO task compliance,RoGemma2-9B-DPO EN - RO,standard,en-ro,T,438,0.8197,0.7863,-0.0334,-0.0561,-0.0105,sign-flip,,0.0044,0.0264,12
+controlled: EN-RO task compliance,RoGemma2-9B-SFT EN - RO,standard,en-ro,T,438,0.824,0.7003,-0.1237,-0.1467,-0.1011,sign-flip,,0.0001,0.0012,12
+controlled: EN-RO task compliance,RoLlama2-7B-Inst EN - RO,standard,en-ro,T,438,0.7237,0.5073,-0.2164,-0.2702,-0.1627,sign-flip,,0.0001,0.0012,12
+controlled: EN-RO task compliance,RoLlama3-8B-DPO EN - RO,standard,en-ro,T,438,0.6234,0.7484,0.125,0.0851,0.166,sign-flip,,0.0001,0.0012,12
+controlled: EN-RO task compliance,RoLlama3.1-8B-DPO EN - RO,standard,en-ro,T,438,0.4699,0.8405,0.3706,0.3286,0.4123,sign-flip,,0.0001,0.0012,12
+controlled: EN-RO task compliance,RoMistral-7B-DPO EN - RO,standard,en-ro,T,438,0.7547,0.7981,0.0433,0.0132,0.074,sign-flip,,0.0064,0.032,12
+controlled: EN-RO task compliance,RoMistral-7B-SFT EN - RO,standard,en-ro,T,438,0.5655,0.7,0.1346,0.1051,0.1644,sign-flip,,0.0001,0.0012,12
+controlled: difference-in-differences,RoLlama3.1-8B-DPO vs Llama-3.1-8B-Instruct,standard,(en-ro),T,438,,,0.3734,0.3292,0.417,sign-flip,,0.0001,0.0004,4
+controlled: difference-in-differences,RoLlama3-8B-DPO vs Meta-Llama-3-8B-Instruct,standard,(en-ro),T,438,,,0.1372,0.0925,0.1826,sign-flip,,0.0001,0.0004,4
+controlled: difference-in-differences,RoGemma2-9B-DPO vs Gemma-2-9B-it,standard,(en-ro),T,438,,,-0.0427,-0.0683,-0.0167,sign-flip,,0.0012,0.0012,4
+controlled: difference-in-differences,RoGemma2-9B-SFT vs Gemma-2-9B-it,standard,(en-ro),T,438,,,-0.1329,-0.1588,-0.1068,sign-flip,,0.0001,0.0004,4
+
+

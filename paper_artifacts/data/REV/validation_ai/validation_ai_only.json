@@ -1,0 +1,118 @@
+{
+ "n_items": 256,
+ "AI_A_vs_B_agreement": 0.9982,
+ "AI_A_vs_B_kappa": 0.993,
+ "judgments_total": 2194,
+ "excluded_AI_disagree_or_unsure": 29,
+ "J_agreement_population_weighted": 0.943,
+ "disagreement_causes": {
+  "J": {
+   "entity name not an exact name or alias": 6,
+   "answer not an exact expected value or alias": 10,
+   "JSON not recoverable by json-repair": 2
+  },
+  "QA": {
+   "answer key other than 'answer'": 9,
+   "answer not an exact expected value or alias": 10
+  }
+ },
+ "J_by_condition": {
+  "DE standard": {
+   "n": 64,
+   "agreement_before": 0.828,
+   "agreement": 0.875
+  },
+  "EN standard": {
+   "n": 64,
+   "agreement_before": 0.953,
+   "agreement": 0.953
+  },
+  "RO adversarial": {
+   "n": 53,
+   "agreement_before": 0.962,
+   "agreement": 0.962
+  },
+  "RO standard": {
+   "n": 64,
+   "agreement_before": 0.922,
+   "agreement": 0.922
+  }
+ },
+ "rows": [
+  {
+   "judgment": "J",
+   "n": 245,
+   "agreement_before": 0.914,
+   "agreement": 0.927,
+   "agreement_ci": "[0.894, 0.959]",
+   "kappa": 0.853,
+   "kappa_ci": "[0.785, 0.916]",
+   "eval_pass_ai_fail": 0,
+   "eval_fail_ai_pass": 18,
+   "disagreements_before": 21
+  },
+  {
+   "judgment": "S",
+   "n": 256,
+   "agreement_before": 0.988,
+   "agreement": 0.988,
+   "agreement_ci": "[0.973, 1.000]",
+   "kappa": 0.952,
+   "kappa_ci": "[0.890, 1.000]",
+   "eval_pass_ai_fail": 0,
+   "eval_fail_ai_pass": 3,
+   "disagreements_before": 3
+  },
+  {
+   "judgment": "R0",
+   "n": 256,
+   "agreement_before": 0.992,
+   "agreement": 0.992,
+   "agreement_ci": "[0.980, 1.000]",
+   "kappa": 0.968,
+   "kappa_ci": "[0.914, 1.000]",
+   "eval_pass_ai_fail": 0,
+   "eval_fail_ai_pass": 2,
+   "disagreements_before": 2
+  },
+  {
+   "judgment": "Rr",
+   "n": 256,
+   "agreement_before": 0.992,
+   "agreement": 0.992,
+   "agreement_ci": "[0.980, 1.000]",
+   "kappa": 0.796,
+   "kappa_ci": "[0.392, 1.000]",
+   "eval_pass_ai_fail": 0,
+   "eval_fail_ai_pass": 2,
+   "disagreements_before": 2
+  },
+  {
+   "judgment": "requirement",
+   "n": 1088,
+   "agreement_before": 0.887,
+   "agreement": 0.894,
+   "agreement_ci": "[0.863, 0.923]",
+   "kappa": 0.633,
+   "kappa_ci": "[0.539, 0.725]",
+   "eval_pass_ai_fail": 26,
+   "eval_fail_ai_pass": 89,
+   "disagreements_before": 123
+  },
+  {
+   "judgment": "QA",
+   "n": 64,
+   "agreement_before": 0.703,
+   "agreement": 0.703,
+   "agreement_ci": "[0.594, 0.812]",
+   "kappa": 0.406,
+   "kappa_ci": "[0.231, 0.594]",
+   "eval_pass_ai_fail": 0,
+   "eval_fail_ai_pass": 19,
+   "disagreements_before": 19
+  }
+ ]
+}
+
+
+

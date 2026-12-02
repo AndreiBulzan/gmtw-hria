@@ -1,0 +1,11 @@
+checkpoint,rope_affected,adapters,acad_base,acad_repaired_mean,delta_mean,delta_per_seed,seed_range,retrained_s0_minus_original_s0
+RoLlama3.1-8B-DPO,True,retrained (base config restored),53.7,54.66,0.96,+0.88|+0.89|+1.10,0.22,
+RoGemma2-9B-DPO,False,original,59.48,57.47,-2.01,-1.93|-2.14|-1.97,0.21,-0.33
+RoGemma2-9B-SFT,False,original,54.29,56.38,2.09,+1.18|+2.79|+2.29,1.61,0.21
+RoLlama3-8B-DPO,True,retrained (base config restored),55.9,55.45,-0.45,-0.25|-0.63|-0.47,0.37,
+RoMistral-7B-DPO,True,retrained (base config restored),56.36,54.22,-2.14,-2.02|-2.03|-2.37,0.35,
+RoMistral-7B-SFT,True,retrained (base config restored),54.23,51.75,-2.48,-2.14|-2.36|-2.93,0.79,
+RoLlama2-7B-Inst,False,original,45.21,44.11,-1.11,-0.89|-1.12|-1.30,0.41,-0.17
+RoGemma-7B-DPO,False,original,48.32,48.64,0.32,+0.42|+0.30|+0.26,0.16,-0.33
+
+

@@ -1,0 +1,43 @@
+[
+ {
+  "split": "standard",
+  "instance_id": "travel_000120",
+  "family": "travel",
+  "status": "exhausted",
+  "n_candidates": 3631,
+  "witness": null
+ },
+ {
+  "split": "standard",
+  "instance_id": "travel_000124",
+  "family": "travel",
+  "status": "exhausted",
+  "n_candidates": 3631,
+  "witness": null
+ },
+ {
+  "split": "standard",
+  "instance_id": "travel_000133",
+  "family": "travel",
+  "status": "exhausted",
+  "n_candidates": 3125,
+  "witness": null
+ },
+ {
+  "split": "standard",
+  "instance_id": "travel_000138",
+  "family": "travel",
+  "status": "exhausted",
+  "n_candidates": 3125,
+  "witness": null
+ },
+ {
+  "split": "standard",
+  "instance_id": "travel_000140",
+  "family": "travel",
+  "status": "exhausted",
+  "n_candidates": 30815,
+  "witness": null
+ }
+]
+

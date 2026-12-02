@@ -1,0 +1,106 @@
+{
+  "n": 438,
+  "T": {
+    "mean": 0.9071156773211567,
+    "low": 0.8888723771472059,
+    "high": 0.925261333985649
+  },
+  "raw_ok": {
+    "mean": 0.997716894977169,
+    "low": 0.9931506849315068,
+    "high": 1.0
+  },
+  "normalized_ok": {
+    "mean": 0.997716894977169,
+    "low": 0.9931506849315068,
+    "high": 1.0
+  },
+  "recovered": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0
+  },
+  "schema": {
+    "mean": 0.9908675799086758,
+    "low": 0.9817351598173516,
+    "high": 0.997716894977169
+  },
+  "joint": {
+    "mean": 0.723744292237443,
+    "low": 0.682648401826484,
+    "high": 0.7648401826484018
+  },
+  "QA_n": 100,
+  "QA": {
+    "mean": 0.9,
+    "low": 0.84,
+    "high": 0.95
+  },
+  "families": {
+    "travel": {
+      "n": 120,
+      "T": 0.9050595238095238,
+      "joint": 0.575
+    },
+    "schedule": {
+      "n": 150,
+      "T": 0.8797301587301587,
+      "joint": 0.64
+    },
+    "fact": {
+      "n": 100,
+      "T": 0.9,
+      "joint": 0.9
+    },
+    "recipe": {
+      "n": 68,
+      "T": 0.9816176470588235,
+      "joint": 0.9117647058823529
+    }
+  },
+  "parse_stage_counts": {
+    "raw": 437,
+    "repaired": 1
+  },
+  "split": "standard",
+  "label": "gemma-2-9b-it_standard_de",
+  "input_file": "/data/workspace/bmorariu/gmtw-hria/new_data/outputs_de_test_de/de_gemma-2-9b-it.jsonl",
+  "input_sha256": "daa1ee896458c0f2b7254ac9470a71fd65dbca9d304c192aa5004bf1170bddaa",
+  "input_id_field": "instance_id",
+  "input_output_field": "output",
+  "input_records": 500,
+  "excluded_records_present": 62,
+  "input_run_metadata": {
+    "model": "google/gemma-2-9b-it",
+    "language": "de"
+  },
+  "scorer_sha256": "245d704aefb1a1d672644a32c13e8672f9e7d54917aea222fa4902285f084a25",
+  "cohort_manifest_sha256": "fb5778c6471c7797614fc4a7b563a2b92a9342e4061350a851e0eb12d2ade61e",
+  "world_file_sha256": "39c25d910f26422e5f8e87c1d2ae683e2f8a852aab19b5d1968cdf85dc3c70b8",
+  "versions": {
+    "numpy": "2.4.6",
+    "json-repair": "0.54.2"
+  },
+  "python": "3.13.17 | packaged by conda-forge | (main, Oct 22 2026, 10:19:54) [GCC 15.3.0]",
+  "bootstrap": {
+    "resamples": 5000,
+    "seed": 20240617,
+    "interval": "pointwise percentile 95%",
+    "scope": "tasks within this single saved run; no between-training-seed uncertainty"
+  },
+  "scale": "All summary means and bounds use 0-1, not percentages.",
+  "evaluator_amendment": {
+    "id": "A1-german-displayed-aliases",
+    "file": "results/followup/code/rev_eval_amendment.py",
+    "sha256": "1a8abcb8e228671c0648df1d5ea8d4d8d106fa2d0fa54e5992e85459a3fa6e80",
+    "aliases": {
+      "Kundenbesprechung": "Kundengespräch",
+      "Projekttreffen": "Projektbesprechung",
+      "Technische Werkstatt": "Technischer Workshop",
+      "Joghurt mit Obst und Müsli": "Joghurt mit Früchten und Granola"
+    }
+  }
+}
+
+
+

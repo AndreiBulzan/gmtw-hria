@@ -1,0 +1,8 @@
+{
+ "n_fact_items": 100,
+ "items_with_translated_answer_key": 100,
+ "QA_as_scored": 0,
+ "QA_after_renaming_key_to_answer": 86,
+ "note": "Counterfactual only; the evaluator does not accept translated answer keys."
+}
+

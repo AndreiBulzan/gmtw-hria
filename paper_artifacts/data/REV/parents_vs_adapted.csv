@@ -1,0 +1,7 @@
+adapted,parent,acad_parent,acad_adapted_base,acad_adapted_repaired,adaptation_gain,repaired_minus_parent,parent_ARC,parent_MMLU,parent_Winogrande,parent_HellaSwag,parent_GSM8k,parent_TruthfulQA
+RoLlama3.1-8B-DPO,Llama-3.1-8B-Instruct,49.67,53.7,54.66,4.03,4.99,42.99,54.02,59.27,55.73,35.41,50.61
+RoGemma2-9B-DPO,Gemma-2-9B-it,57.87,59.48,57.47,1.61,-0.4,54.14,63.67,65.96,62.8,41.22,59.44
+RoGemma2-9B-SFT,Gemma-2-9B-it,57.87,54.29,56.38,-3.58,-1.49,54.14,63.67,65.96,62.8,41.22,59.44
+RoLlama3-8B-DPO,Meta-Llama-3-8B-Instruct,50.5,55.9,55.45,5.4,4.95,43.72,51.83,58.92,52.84,44.12,51.58
+
+

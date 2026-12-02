@@ -1,0 +1,137 @@
+{
+ "seed": 20261128,
+ "per_cell": 8,
+ "n_items": 256,
+ "frame_size": 24072,
+ "cells": {
+  "standard|ro|travel|J=0": {
+   "pool": 1359,
+   "sampled": 8
+  },
+  "standard|ro|travel|J=1": {
+   "pool": 1041,
+   "sampled": 8
+  },
+  "standard|ro|schedule|J=0": {
+   "pool": 2254,
+   "sampled": 8
+  },
+  "standard|ro|schedule|J=1": {
+   "pool": 746,
+   "sampled": 8
+  },
+  "standard|ro|fact|J=0": {
+   "pool": 564,
+   "sampled": 8
+  },
+  "standard|ro|fact|J=1": {
+   "pool": 1436,
+   "sampled": 8
+  },
+  "standard|ro|recipe|J=0": {
+   "pool": 496,
+   "sampled": 8
+  },
+  "standard|ro|recipe|J=1": {
+   "pool": 864,
+   "sampled": 8
+  },
+  "standard|en|travel|J=0": {
+   "pool": 1015,
+   "sampled": 8
+  },
+  "standard|en|travel|J=1": {
+   "pool": 425,
+   "sampled": 8
+  },
+  "standard|en|schedule|J=0": {
+   "pool": 1234,
+   "sampled": 8
+  },
+  "standard|en|schedule|J=1": {
+   "pool": 566,
+   "sampled": 8
+  },
+  "standard|en|fact|J=0": {
+   "pool": 357,
+   "sampled": 8
+  },
+  "standard|en|fact|J=1": {
+   "pool": 843,
+   "sampled": 8
+  },
+  "standard|en|recipe|J=0": {
+   "pool": 264,
+   "sampled": 8
+  },
+  "standard|en|recipe|J=1": {
+   "pool": 552,
+   "sampled": 8
+  },
+  "standard|de|travel|J=0": {
+   "pool": 1034,
+   "sampled": 8
+  },
+  "standard|de|travel|J=1": {
+   "pool": 406,
+   "sampled": 8
+  },
+  "standard|de|schedule|J=0": {
+   "pool": 1663,
+   "sampled": 8
+  },
+  "standard|de|schedule|J=1": {
+   "pool": 137,
+   "sampled": 8
+  },
+  "standard|de|fact|J=0": {
+   "pool": 642,
+   "sampled": 8
+  },
+  "standard|de|fact|J=1": {
+   "pool": 558,
+   "sampled": 8
+  },
+  "standard|de|recipe|J=0": {
+   "pool": 596,
+   "sampled": 8
+  },
+  "standard|de|recipe|J=1": {
+   "pool": 220,
+   "sampled": 8
+  },
+  "adversarial|ro|travel|J=0": {
+   "pool": 1824,
+   "sampled": 8
+  },
+  "adversarial|ro|travel|J=1": {
+   "pool": 156,
+   "sampled": 8
+  },
+  "adversarial|ro|schedule|J=0": {
+   "pool": 1459,
+   "sampled": 8
+  },
+  "adversarial|ro|schedule|J=1": {
+   "pool": 41,
+   "sampled": 8
+  },
+  "adversarial|ro|fact|J=0": {
+   "pool": 226,
+   "sampled": 8
+  },
+  "adversarial|ro|fact|J=1": {
+   "pool": 774,
+   "sampled": 8
+  },
+  "adversarial|ro|recipe|J=0": {
+   "pool": 234,
+   "sampled": 8
+  },
+  "adversarial|ro|recipe|J=1": {
+   "pool": 86,
+   "sampled": 8
+  }
+ }
+}
+

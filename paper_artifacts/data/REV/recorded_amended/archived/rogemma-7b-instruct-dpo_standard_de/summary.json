@@ -1,0 +1,109 @@
+{
+  "n": 438,
+  "T": {
+    "mean": 0.40672428788867143,
+    "low": 0.37940265546858015,
+    "high": 0.4342332572298325
+  },
+  "raw_ok": {
+    "mean": 0.0182648401826484,
+    "low": 0.00684931506849315,
+    "high": 0.0319634703196347
+  },
+  "normalized_ok": {
+    "mean": 0.9018264840182648,
+    "low": 0.8744292237442922,
+    "high": 0.9292237442922374
+  },
+  "recovered": {
+    "mean": 0.9726027397260274,
+    "low": 0.95662100456621,
+    "high": 0.9863013698630136
+  },
+  "schema": {
+    "mean": 0.3447488584474886,
+    "low": 0.2990867579908676,
+    "high": 0.3904109589041096
+  },
+  "joint": {
+    "mean": 0.02968036529680365,
+    "low": 0.01598173515981735,
+    "high": 0.045662100456621
+  },
+  "QA_n": 100,
+  "QA": {
+    "mean": 0.06,
+    "low": 0.02,
+    "high": 0.11
+  },
+  "families": {
+    "travel": {
+      "n": 120,
+      "T": 0.4454166666666667,
+      "joint": 0.0
+    },
+    "schedule": {
+      "n": 150,
+      "T": 0.5673015873015873,
+      "joint": 0.04
+    },
+    "fact": {
+      "n": 100,
+      "T": 0.06,
+      "joint": 0.06
+    },
+    "recipe": {
+      "n": 68,
+      "T": 0.49411764705882355,
+      "joint": 0.014705882352941176
+    }
+  },
+  "parse_stage_counts": {
+    "invalid": 6,
+    "missing": 6,
+    "normalized": 387,
+    "raw": 8,
+    "repaired": 31
+  },
+  "split": "standard",
+  "label": "rogemma-7b-instruct-dpo_standard_de",
+  "input_file": "/data/workspace/bmorariu/gmtw-hria/new_data/outputs_de_test_de/de_rogemma-7b-instruct-dpo.jsonl",
+  "input_sha256": "56307d16878642b8c982ec664a8e278da3336e93adc1915a70a5a950e2aa798c",
+  "input_id_field": "instance_id",
+  "input_output_field": "output",
+  "input_records": 500,
+  "excluded_records_present": 62,
+  "input_run_metadata": {
+    "model": "OpenLLM-Ro/RoGemma-7b-Instruct-DPO",
+    "language": "de"
+  },
+  "scorer_sha256": "245d704aefb1a1d672644a32c13e8672f9e7d54917aea222fa4902285f084a25",
+  "cohort_manifest_sha256": "fb5778c6471c7797614fc4a7b563a2b92a9342e4061350a851e0eb12d2ade61e",
+  "world_file_sha256": "39c25d910f26422e5f8e87c1d2ae683e2f8a852aab19b5d1968cdf85dc3c70b8",
+  "versions": {
+    "numpy": "2.4.6",
+    "json-repair": "0.54.2"
+  },
+  "python": "3.13.17 | packaged by conda-forge | (main, Oct 22 2026, 10:19:54) [GCC 15.3.0]",
+  "bootstrap": {
+    "resamples": 5000,
+    "seed": 20240617,
+    "interval": "pointwise percentile 95%",
+    "scope": "tasks within this single saved run; no between-training-seed uncertainty"
+  },
+  "scale": "All summary means and bounds use 0-1, not percentages.",
+  "evaluator_amendment": {
+    "id": "A1-german-displayed-aliases",
+    "file": "results/followup/code/rev_eval_amendment.py",
+    "sha256": "1a8abcb8e228671c0648df1d5ea8d4d8d106fa2d0fa54e5992e85459a3fa6e80",
+    "aliases": {
+      "Kundenbesprechung": "Kundengespräch",
+      "Projekttreffen": "Projektbesprechung",
+      "Technische Werkstatt": "Technischer Workshop",
+      "Joghurt mit Obst und Müsli": "Joghurt mit Früchten und Granola"
+    }
+  }
+}
+
+
+

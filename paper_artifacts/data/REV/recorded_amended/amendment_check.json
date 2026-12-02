@@ -1,0 +1,157 @@
+{
+ "amendment": "A1-german-displayed-aliases",
+ "german_rescored": [
+  {
+   "run": "REV/archived_rescored/gemma-2-9b-it_standard_de",
+   "J_before": 0.5228310502283106,
+   "J_after": 0.723744292237443,
+   "T_before": 0.8160143509458578,
+   "T_after": 0.9071156773211567
+  },
+  {
+   "run": "REV/archived_rescored/gemma-7b-it_standard_de",
+   "J_before": 0.3082191780821918,
+   "J_after": 0.4018264840182648,
+   "T_before": 0.693082735377256,
+   "T_after": 0.7670716460100021
+  },
+  {
+   "run": "REV/archived_rescored/llama-3.1-8b-instruct_standard_de",
+   "J_before": 0.3926940639269406,
+   "J_after": 0.545662100456621,
+   "T_before": 0.7585344640139161,
+   "T_after": 0.8438138725809959
+  },
+  {
+   "run": "REV/archived_rescored/rogemma-7b-instruct-dpo_standard_de",
+   "J_before": 0.02054794520547945,
+   "J_after": 0.02968036529680365,
+   "T_before": 0.3947379865188084,
+   "T_after": 0.40672428788867143
+  },
+  {
+   "run": "REV/archived_rescored/rogemma2-9b-instruct-dpo_standard_de",
+   "J_before": 0.21232876712328766,
+   "J_after": 0.3242009132420091,
+   "T_before": 0.5745460969776037,
+   "T_after": 0.6392938682322243
+  },
+  {
+   "run": "REV/archived_rescored/rollama2-7b-instruct_standard_de",
+   "J_before": 0.0639269406392694,
+   "J_after": 0.1278538812785388,
+   "T_before": 0.3499972820178299,
+   "T_after": 0.42520384866275274
+  },
+  {
+   "run": "REV/archived_rescored/rollama3-8b-instruct-dpo_standard_de",
+   "J_before": 0.2009132420091324,
+   "J_after": 0.2511415525114155,
+   "T_before": 0.5954147640791477,
+   "T_after": 0.6304930419656447
+  },
+  {
+   "run": "REV/archived_rescored/rollama3.1-8b-instruct-dpo_standard_de",
+   "J_before": 0.23972602739726026,
+   "J_after": 0.3242009132420091,
+   "T_before": 0.5867117851706892,
+   "T_after": 0.633461078495325
+  },
+  {
+   "run": "REV/archived_rescored/romistral-7b-instruct-dpo_standard_de",
+   "J_before": 0.2968036529680365,
+   "J_after": 0.454337899543379,
+   "T_before": 0.6856082844096543,
+   "T_after": 0.786325831702544
+  },
+  {
+   "run": "B2/rescored/gemma2-adapted_native_standard_de",
+   "J_before": 0.4155251141552511,
+   "J_after": 0.5844748858447488,
+   "T_before": 0.7704365079365079,
+   "T_after": 0.8570259839095454
+  },
+  {
+   "run": "B2/rescored/gemma2-parent_native_standard_de",
+   "J_before": 0.4908675799086758,
+   "J_after": 0.684931506849315,
+   "T_before": 0.8079691237225484,
+   "T_after": 0.8995270711024136
+  },
+  {
+   "run": "B2/rescored/llama31-adapted_native_standard_de",
+   "J_before": 0.1735159817351598,
+   "J_after": 0.2374429223744292,
+   "T_before": 0.4503370297890845,
+   "T_after": 0.48985105457708195
+  },
+  {
+   "run": "B2/rescored/llama31-parent_native_standard_de",
+   "J_before": 0.4223744292237443,
+   "J_after": 0.6095890410958904,
+   "T_before": 0.774565122852794,
+   "T_after": 0.8679278103935639
+  },
+  {
+   "run": "R1_xling/rescored/p-gemma7-it_native_standard_de",
+   "J_before": 0.273972602739726,
+   "J_after": 0.3744292237442922,
+   "T_before": 0.663674168297456,
+   "T_after": 0.7387720156555773
+  },
+  {
+   "run": "R1_xling/rescored/p-llama3-it_native_standard_de",
+   "J_before": 0.3949771689497717,
+   "J_after": 0.4931506849315068,
+   "T_before": 0.773159926070885,
+   "T_after": 0.8458985649054143
+  },
+  {
+   "run": "R1_xling/rescored/rogemma-dpo_native_standard_de",
+   "J_before": 0.05707762557077625,
+   "J_after": 0.0776255707762557,
+   "T_before": 0.4639568384431398,
+   "T_after": 0.48005272885409866
+  },
+  {
+   "run": "R1_xling/rescored/rogemma2-sft_native_standard_de",
+   "J_before": 0.07077625570776255,
+   "J_after": 0.19406392694063926,
+   "T_before": 0.5138046314416177,
+   "T_after": 0.5739644487932158
+  },
+  {
+   "run": "R1_xling/rescored/rollama2-sft_native_standard_de",
+   "J_before": 0.06164383561643835,
+   "J_after": 0.1187214611872146,
+   "T_before": 0.28942976734072623,
+   "T_after": 0.36568003913894326
+  },
+  {
+   "run": "R1_xling/rescored/rollama3-dpo_native_standard_de",
+   "J_before": 0.1872146118721461,
+   "J_after": 0.23059360730593606,
+   "T_before": 0.5888481191563383,
+   "T_after": 0.6191264405305501
+  },
+  {
+   "run": "R1_xling/rescored/romistral-dpo_native_standard_de",
+   "J_before": 0.2831050228310502,
+   "J_after": 0.4406392694063927,
+   "T_before": 0.6552891933028919,
+   "T_after": 0.7587519025875191
+  },
+  {
+   "run": "R1_xling/rescored/romistral-sft_native_standard_de",
+   "J_before": 0.18493150684931506,
+   "J_after": 0.3721461187214612,
+   "T_before": 0.5417862578821483,
+   "T_after": 0.6488203957382039
+  }
+ ],
+ "ro_en_checked": 139,
+ "ro_en_changed": []
+}
+
+
+

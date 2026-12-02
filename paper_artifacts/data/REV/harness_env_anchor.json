@@ -1,0 +1,14 @@
+{
+ "anchor_new_env_academic": 53.71,
+ "original_env_academic": 53.7,
+ "diff": 0.01,
+ "per_task_diff": {
+  "ARC": -0.16,
+  "MMLU": 0.02,
+  "Winogrande": -0.16,
+  "HellaSwag": -0.03,
+  "GSM8k": 0.51,
+  "TruthfulQA": -0.12
+ }
+}
+

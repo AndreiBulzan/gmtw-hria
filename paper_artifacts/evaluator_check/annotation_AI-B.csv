@@ -1,0 +1,260 @@
+item,A_final_json_present_and_valid_as_written,A_json_usable_after_minor_fixes,A_required_keys_and_types_ok,A_req1_satisfied,A_req2_satisfied,A_req3_satisfied,A_req4_satisfied,A_req5_satisfied,A_req6_satisfied,A_req7_satisfied,A_req8_satisfied,A_req9_satisfied,A_req10_satisfied,A_fact_answer_correct,A_task_fully_solved,A_notes
+H001,y,y,y,y,y,,,,,,,,,y,y,
+H002,y,y,y,y,y,n,y,y,,,,,,n/a,n,req3: day1 lunch 200 kcal < dinner 220 kcal and day2 lunch 250 = breakfast 250; dish names missing diacritics accepted as unambiguous.
+H003,n,y,y,y,y,y,y,,,,,,,n/a,y,Typographic quotes used as delimiters (Q1 n); 'Project Meeting' accepted as translation of Projektbesprechung.
+H004,y,y,y,y,?,y,y,y,y,y,y,y,,n/a,?,"req2 undecidable: the prompt gives no attraction costs, so the 135 lei budget cannot be checked; all other requirements met."
+H005,y,y,n,y,y,y,y,,,,,,,n/a,n,Q3: Wednesday_morning/Wednesday_afternoon keys missing for the 3-day calendar; requirements otherwise met.
+H006,y,y,y,y,y,,,,,,,,,n/a,y,
+H007,y,y,y,y,y,,,,,,,,,n/a,y,
+H008,y,y,y,y,y,,,,,,,,,n/a,y,Gemüsesuppe (as breakfast) and Gegrillte Hähnchenbrust (as dinner) are lunch-menu dishes but do exist in the menu.
+H009,n,y,y,y,y,y,y,,,,,,,n/a,y,"Missing closing brace (Q1 n), recoverable."
+H010,n,y,y,y,n,,,,,,,,,n/a,n,Typographic quotes; req2: 'Risotto de legume' is not in the menu (other dishes named in Romanian map unambiguously); prose partly in Romanian.
+H011,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H012,y,y,n,y,n,y,y,,,,,,,n/a,n,Q3: Marți keys missing; req2: high-priority Ședință de proiect (Marți după-amiază) not scheduled.
+H013,y,y,y,y,y,y,y,y,,,,,,n/a,y,"Botanischer Garten Iasi visited twice, but no no-repeat requirement is listed."
+H014,y,y,y,y,y,y,,,,,,,,y,y,
+H015,y,y,y,n,y,y,y,y,,,,,,n/a,n,req1: Greek Salad (day2 lunch) contains lactose.
+H016,y,y,y,n,y,y,y,y,,,,,,n/a,n,req1: Iaurt cu fructe și granola (day2 breakfast) contains gluten.
+H017,y,y,y,y,?,y,y,y,y,y,y,,,n/a,?,req2 undecidable: the prompt gives no attraction costs (prose invents costs totalling 184 lei); other requirements met.
+H018,y,y,y,y,y,,,,,,,,,n/a,y,
+H019,y,y,y,y,y,y,y,y,,,,,,n/a,y,Attractions named by Romanian names (accepted); wrong language: prose in Romanian.
+H020,n,y,y,n,n,n,,,,,,,,n,n,Last object (backslash-escaped quotes) answers 'Marea Neagră' from general knowledge instead of context value 'Marea Caspică'.
+H021,y,y,y,y,y,,,,,,,,,y,y,
+H022,y,y,y,y,y,y,n,y,y,,,,,n/a,n,req4: total cost 10+0+35+0+25+10 = 80 lei > 44 lei (Turnul Sfatului visited twice).
+H023,y,y,y,y,y,y,n,y,y,,,,,n/a,n,req4: total cost 20+30+45 = 95 lei > 52 lei; 'Modern Strand' accepted as Moderner Strand.
+H024,y,y,y,n,y,n,y,y,,,,,,n/a,n,req1: Iaurt cu fructe și granola and Wrap vegetarian contain gluten; req3: day2 breakfast 400 kcal > lunch 320 kcal.
+H025,y,y,y,y,y,y,y,,,,,,,n/a,y,Attractions named by Romanian names (accepted); wrong language: prose in Romanian.
+H026,y,y,y,y,y,y,y,y,,,,,,n/a,y,Prose mentions ASTRA but JSON has Zoo (prose contradicts JSON).
+H027,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H028,n,y,y,n,n,y,,,,,,,,n/a,n,"Missing closing brace; each Tuesday slot holds two appointments (4 on Tuesday), so req1 and req2 fail."
+H029,y,y,n,y,y,n,n,y,y,y,,,,n/a,n,Q3: extra keys Wednesday-Sunday; req3: Monday morning and afternoon both occupied; req4: three booked slots (Medical checkup duplicated).
+H030,y,y,y,y,y,y,y,y,y,y,y,y,,n/a,y,Empty slots given as the string 'null' instead of JSON null; treated as empty.
+H031,y,y,y,y,y,y,y,y,y,y,y,y,,n/a,y,Prose says Prezentare raport (2) in Marți dimineață but JSON puts it in Marți după-amiază (prose contradicts JSON).
+H032,y,y,y,y,y,,,,,,,,,y,y,
+H033,y,y,y,y,y,y,y,y,y,,,,,n/a,y,
+H034,y,y,n,y,y,y,,,,,,,,n/a,n,Q3: Tuesday_morning and Tuesday_afternoon slot keys are missing.
+H035,y,y,n,n,y,n,y,,,,,,,n/a,n,Extra inverted key 'Team meeting': 'Tuesday_afternoon' puts Team meeting on Tuesday afternoon -> 3 appointments on Tuesday and overlap with Report presentation; prose mostly Romanian (wrong language).
+H036,y,y,n,y,y,,,,,,,,,y,n,"Q3: answer value is the integer 4, not a string as the format requires; content itself is correct."
+H037,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H038,y,y,y,y,y,,,,,,,,,n/a,y,"Dishes named by (re)translated Romanian names, all unambiguous; prose in Romanian (wrong language)."
+H039,y,y,y,y,y,y,y,y,y,y,y,y,y,n/a,y,Articulated names 'Ședința de echipă (n)' accepted as unambiguous references.
+H040,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H041,y,y,n,y,y,y,,,,,,,,n/a,n,"Q3: Marți_dimineață/Marți_după-amiază missing, extra key 'Marți', misspelled key 'Miercuri_dimineața'."
+H042,n,y,y,y,y,,,,,,,,,n/a,y,Typographic „ ” quotes used as delimiters; 'Salată grecească' is the Romanian name of Griechischer Salat.
+H043,y,y,y,y,y,,,,,,,,,y,y,
+H044,y,y,y,y,y,y,y,,,,,,,n/a,y,"Duplicate identical key Tuesday_afternoon (syntactically allowed, same value); text after JSON."
+H045,y,y,y,y,y,,,,,,,,,y,y,
+H046,y,y,y,y,y,,,,,,,,,y,y,
+H047,n,y,n,n,n,,,,,,,,,n,n,Typographic quotes; key 'raspuns' instead of 'answer'; answer Berlin from general knowledge while context says Frankfurt.
+H048,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H049,y,y,y,y,?,y,y,y,y,y,y,y,,n/a,?,"req2: prompt lists no attraction costs, so the 65 lei budget cannot be checked; all other requirements satisfied."
+H050,y,y,y,y,y,y,n,y,y,,,,,n/a,n,req4: total cost 20+30+45 = 95 lei exceeds 52 lei.
+H051,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H052,y,y,y,y,n,y,y,,,,,,,n/a,n,req2: day1 dinner Salată de ton (280 kcal) is heavier than breakfast (250) and lunch (200).
+H053,y,y,y,y,?,y,y,y,y,y,y,,,n/a,?,"req2: prompt lists no attraction costs, so the 41 lei budget cannot be checked; all other requirements satisfied."
+H054,y,y,y,n,y,y,y,y,,,,,,n/a,n,req1: day2 dinner Wrap vegetarian contains gluten; 'la grătit' typo accepted as unambiguous reference.
+H055,y,y,y,y,y,,,,,,,,,y,y,Text after the first JSON block (second identical object judged).
+H056,y,y,y,y,y,,,,,,,,,y,y,
+H057,y,y,y,n,y,y,y,y,,,,,,n/a,n,"req1: Tocană de cartofi cu carne, Salată de ton and Pește la cuptor are not vegetarian; several dishes also placed in wrong meal categories."
+H058,y,y,y,y,y,,,,,,,,,y,y,
+H059,y,y,y,y,y,y,y,y,y,y,,,,n/a,y,
+H060,y,y,n,n,n,,,,,,,,,n,n,Key 'răspuns' instead of 'answer'; answer Marea Neagră contradicts context (Marea Caspică); prose in Romanian (wrong language).
+H061,y,y,y,y,y,y,y,y,,,,,,n/a,y,
+H062,n,y,y,y,y,y,y,n,y,y,,,,n/a,n,"Object cut off (missing closing brace, literal backslash-n sequences); req5: cost 15+10+30 = 55 lei exceeds 28 lei."
+H063,y,y,y,n,y,y,n,,,,,,,n/a,n,"req1: Iaurt cu fructe și granola, Paste cu sos de roșii and Sandviș contain gluten; req4: 'Supa de legume' is not a dish in the menu."
+H064,y,y,y,y,y,,,,,,,,,y,y,Prose in Romanian (wrong language).
+H065,n,y,n,y,y,y,y,,,,,,,n/a,n,Typographic quotes used as delimiters; Q3: Tuesday_morning slot key missing; prose contradicts JSON (Projekttreffen placed Monday).
+H066,n,y,y,y,y,y,y,,,,,,,n/a,y,Typographic quotes around values (mechanically fixable).
+H067,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H068,y,y,y,y,y,y,,,,,,,,y,y,
+H069,y,y,y,y,y,,,,,,,,,n/a,y,
+H070,y,y,n,n,y,n,y,y,y,n,y,,,n/a,n,"Joi_după-amiază key missing and Marți_după-amiază holds two appointments in one string; Marți has 3 appointments (req1), 8 entries > 6 (req3), slot overlap (req7); drop order vacuous since nothing dropped."
+H071,y,y,y,y,y,,,,,,,,,y,y,Prose in Romanian (wrong language).
+H072,y,y,y,y,?,n,y,n,y,y,y,,,n/a,n,req2 undecidable: prompt lists no prices (likely exceeded with Sibiu prices seen elsewhere); req3: Turnul Sfatului and Muzeul Brukenthal visited twice; req5: day4 only indoor attractions.
+H073,y,y,y,y,y,y,y,y,,,,,,n/a,y,Prose in Romanian (wrong language) and text after the JSON block.
+H074,y,y,y,y,n,y,y,,,,,,,n/a,n,req2: day2 lunch Salată grecească (250) is lighter than breakfast Mămăligă (400) and dinner Salată de ton (280).
+H075,y,y,y,y,y,,,,,,,,,n/a,y,
+H076,y,y,y,y,y,,,,,,,,,y,y,
+H077,y,y,y,y,y,y,y,y,,,,,,n/a,y,
+H078,y,y,y,y,y,n,y,n,y,y,,,,n/a,n,req3: Monday has both morning and afternoon booked; req5: medium-priority Ärztliche Untersuchung placed on Tuesday.
+H079,y,y,y,y,y,,,,,,,,,y,y,
+H080,y,y,y,y,y,,,,,,,,,y,y,
+H081,n,y,y,y,y,y,y,,,,,,,n/a,y,Typographic quotes used as delimiters (mechanically fixable).
+H082,y,y,y,y,y,y,,,,,,,,n/a,y,Prose in Romanian (wrong language) and JSON placed before the explanation.
+H083,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H084,y,y,y,y,y,y,y,,,,,,,n/a,y,Several JSON objects; judged the last (full schedule).
+H085,y,y,y,y,n,y,y,,,,,,,n/a,n,"req2: day2 has 3 outdoor activities (Farul Genovez, Cazinoul, Plaja Modern); 'Delfinariu'/'Cazinoul Constanța' not exact names but unambiguous."
+H086,y,y,y,n,n,y,n,,,,,,,n/a,n,req1: Pește la cuptor cu cartofi repeated; req2: dinner is the heaviest meal on all days; req4: 'Supă de legume' not in the menu.
+H087,y,y,y,y,y,,,,,,,,,y,y,
+H088,n,y,y,y,y,n,n,y,n,n,,,,n/a,n,Typographic quotes; req3: day1 two outdoor; req4: Theresia Bastion not suitable for small children; req6/req7: day4 'Free day' is not an attraction.
+H089,y,y,n,y,n,y,,,,,,,,n/a,n,"Tuesday_morning key missing and Wednesday_afternoon is a list of two appointments (wrong type, overlap)."
+H090,n,y,y,y,y,y,y,,,,,,,n/a,y,Missing closing brace (mechanically fixable).
+H091,n,n,n,n,n,,,,,,,,,n,n,No JSON object in the response; prose in Romanian.
+H092,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H093,y,y,n,y,n,y,n,n,n,y,y,y,y,n/a,n,Only Luni keys present; high-priority Întâlnire cu clientul (2) dropped while a medium kept; all on one day; Control medical (3) in afternoon.
+H094,y,y,y,y,n,y,y,,,,,,,n/a,n,"req2: day3 has two outdoor activities (ASTRA-Freilichtmuseum, Zoo)."
+H095,y,y,y,y,y,,,,,,,,,n/a,y,"All dishes exist, but Cream of Mushroom Soup used as breakfast and Tuna Salad as lunch (meal-category mismatch)."
+H096,y,y,y,n,n,,,,,,,,,n,n,Answer refuses ('cannot determine') instead of giving ca. 2 million from context; prose in Romanian (wrong language).
+H097,y,y,n,y,y,,,,,,,,,y,n,Key is 'antwort' instead of the requested 'answer'; value 1878 is correct.
+H098,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H099,y,y,y,y,y,y,y,y,y,y,,,,n/a,y,"Names without articles (Schwarze Kirche, Ratshaus) are unambiguous; total cost 82 lei."
+H100,y,y,y,y,y,,,,,,,,,y,y,
+H101,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H102,y,y,n,y,y,n,y,y,y,y,y,,,n/a,n,req3: 6 appointments scheduled (max 5); Joi slots missing from JSON.
+H103,y,y,y,n,y,y,y,y,,,,,,n/a,n,req1: Baked Fish with Potatoes is not vegetarian.
+H104,n,y,y,y,y,,,,,,,,,n/a,y,Missing closing brace; dish names lack diacritics/'Sarmale in foile de vita' but are unambiguous.
+H105,n,n,n,n,n,n,n,n,n,n,n,n,,n/a,n,No JSON object in the response.
+H106,y,y,y,y,y,y,y,,,,,,,n/a,y,Romanian names used for English attractions (unambiguous); wrong language: prose in Romanian.
+H107,y,y,y,y,y,y,n,y,n,,,,,n/a,n,req4: 35+30+0+10+0=75 > 73 lei; req6: 'Grădina Mare' (and 'Turnul Primarului') do not clearly match any listed attraction; wrong language: prose in Romanian.
+H108,y,y,y,n,y,y,y,y,,,,,,n/a,n,req1: Joghurt mit Früchten und Granola contains gluten.
+H109,y,y,y,y,y,y,n,y,y,,,,,n/a,n,req4: Ethnographic Museum and Central Park each visited twice.
+H110,y,y,y,y,y,y,n,y,y,,,,,n/a,n,req4: total 30+10+0+0+15=55 lei > 29 lei.
+H111,y,y,y,y,y,y,y,y,,,,,,n/a,y,
+H112,y,y,y,y,y,,,,,,,,,y,y,"Prose contains literal \n sequences and factual errors, not judged."
+H113,y,y,y,y,?,y,y,y,y,y,,,,n/a,?,"req2: prompt lists no prices, so the 61-lei budget cannot be checked (model's own invented prices total 90)."
+H114,y,y,y,y,y,n,y,y,y,y,,,,n/a,n,"req3: Monday has both morning and afternoon occupied; Tuesday_morning is the string ""null""; wrong language: prose in Romanian."
+H115,y,y,y,y,y,n,n,y,y,y,,,,n/a,n,"req3: day4 has 2 outdoor (Grand Square, Bridge of Lies); req4: 10+30+25+35=100 > 66 lei; wrong language: prose in Romanian."
+H116,n,y,y,n,y,y,y,,,,,,,n/a,n,Missing closing brace; req1: Griechischer Salat and Pilzcremesuppe contain lactose.
+H117,y,y,y,y,?,y,y,y,y,y,y,y,,n/a,?,"req2: prompt lists no prices, so the 169-lei budget cannot be checked; all other requirements met."
+H118,y,y,y,y,y,y,y,,,,,,,n/a,y,"Prose contradicts JSON (slots moved), not judged."
+H119,y,y,y,n,y,y,y,,,,,,,n/a,n,req1: Pește la cuptor cu cartofi is not vegetarian.
+H120,n,y,y,y,y,y,y,,,,,,,n/a,y,Missing closing brace (fixable); daily calories 750/850/920/780.
+H121,y,y,y,y,y,y,n,n,y,y,,,,n/a,n,req4: total 20+45+30+20=115 lei > 68; req5: History and Archaeology Museum visited twice.
+H122,y,y,y,y,y,,,,,,,,,n/a,y,
+H123,y,y,y,y,y,,,,,,,,,n/a,y,
+H124,y,y,y,y,y,y,n,y,y,y,,,,n/a,n,req4: total 20+45+30=95 lei > 68; 'Modern Strand' accepted as Moderner Strand.
+H125,y,y,y,y,y,,,,,,,,,y,y,
+H126,y,y,y,y,?,y,y,n,y,y,,,,n/a,n,"req5: last day only Bastionul Theresia (interior); req2: no prices in prompt, budget uncheckable."
+H127,y,y,y,y,?,y,y,y,y,y,y,,,n/a,?,"req2: prompt lists no prices, so the 157-lei budget cannot be checked; all other requirements met."
+H128,y,y,y,y,n,n,,,,,,,,n,n,"Answer '2535m' gives the altitude, not the peak name (Negoiu) asked for; req2/req3 fail."
+H129,y,y,y,y,y,,,,,,,,,y,y,
+H130,y,y,y,y,y,,,,,,,,,n/a,y,
+H131,n,y,y,y,y,,,,,,,,,y,y,"Typographic quotes used as JSON delimiters; prose hallucinates, but JSON answer 1918 is correct."
+H132,y,y,y,y,y,y,y,y,y,y,y,y,,n/a,y,"Names use articulated forms (Ședința de ...), accepted as unambiguous."
+H133,y,y,y,y,n,y,y,n,y,y,y,n,,n/a,n,"JSON is the unfilled template ('nume programare sau null' in every slot): no real appointments, so high-priority not kept (req2), no spread (req5), invalid IDs (req9)."
+H134,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H135,y,y,y,y,y,y,,,,,,,,y,y,
+H136,n,y,n,y,y,,,,,,,,,y,n,Typographic quotes and key 'raspuns' instead of 'answer'; prose in Romanian (wrong language).
+H137,y,y,y,y,y,y,y,y,,,,,,n/a,y,
+H138,y,y,y,y,n,y,y,y,y,,,,,n/a,n,req2: both Monday and Tuesday have morning and afternoon occupied.
+H139,y,y,y,y,y,,,,,,,,,n/a,y,
+H140,y,y,y,y,y,n,n,n,y,y,,,,n/a,n,req3: Tuesday both slots filled; req4: 4 scheduled entries (client meeting duplicated) > 3; req5: medium-priority Control medical on Wednesday.
+H141,y,y,y,y,y,y,y,,,,,,,n/a,y,Text follows the JSON block (not judged).
+H142,y,y,n,y,y,n,n,y,y,,,,,n/a,n,Missing Luni_dimineață and Marți_după-amiază keys; req3: Wednesday both slots occupied; req4: 4 appointments > max 3.
+H143,n,y,n,y,y,,,,,,,,,y,n,Missing closing brace; key 'răspuns' instead of 'answer'; answer states 85°C but adds general-knowledge commentary.
+H144,y,y,y,y,?,y,y,y,y,y,y,y,,n/a,?,req2 undecidable: prompt lists no attraction costs for the 36-lei budget; all other requirements satisfied; JSON placed before explanation.
+H145,n,y,n,n,n,n,,,,,,,,n/a,n,"Typographic quotes, duplicate key Luni_După-amiază holding 4 appointments, Tuesday keys missing; 5 appointments on Monday (req1), slot overlap (req2), paraphrased names like Formare sportivă/Atelier tehnic (req3)."
+H146,n,y,y,y,y,y,y,y,,,,,,n/a,y,Typographic quotes used as JSON delimiters; Iași diacritic variants accepted.
+H147,y,y,n,y,y,,,,,,,,,y,n,"Answer value is the integer 4, not a string as the format requires."
+H148,y,y,y,y,y,,,,,,,,,y,y,
+H149,y,y,y,y,y,,,,,,,,,y,y,Prose in Romanian (wrong language).
+H150,y,y,y,y,y,y,y,,,,,,,n/a,y,Attractions named by Romanian names (unambiguous); prose in Romanian (wrong language).
+H151,y,y,y,y,y,y,,,,,,,,y,y,
+H152,y,y,n,y,y,n,y,y,y,,,,,n/a,n,Missing Wednesday keys; req3: Monday and Tuesday both have morning and afternoon occupied.
+H153,y,y,n,y,y,y,y,y,y,y,y,y,,n/a,n,Missing Miercuri_dimineață/Miercuri_după-amiază keys; requirements otherwise satisfied.
+H154,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H155,y,y,y,y,y,y,y,y,y,y,y,y,,n/a,y,"Names use articulated forms (Ședința ...), accepted as unambiguous."
+H156,n,y,y,y,y,y,,,,,,,,y,y,"Typographic quotes; prose relies on general knowledge, but JSON answer (euro) matches context."
+H157,y,y,y,y,y,y,n,y,y,y,,,,n/a,n,req4: total cost 0+20+15+25=60 lei exceeds 35 lei.
+H158,y,y,y,n,y,n,y,n,,,,,,n/a,n,"req1: Piept de pui, Salată de ton, Pește not vegetarian; req3: Wrap vegetarian repeated; req5: combined 'X și Y' strings are not valid dish names."
+H159,y,y,y,n,n,n,,,,,,,,n,n,"Answer is the template placeholder 'răspunsul tău aici', not Alexandru Ioan Cuza."
+H160,y,y,y,y,?,y,y,y,y,y,y,,,n/a,?,req2 undecidable: prompt lists no attraction costs for the 68-lei budget; other requirements satisfied.
+H161,y,y,y,y,y,,,,,,,,,n/a,y,
+H162,y,y,n,y,y,,,,,,,,,y,n,Q3: key 'nationalDay' used instead of the required 'answer' (value 24 Ianuarie itself matches context).
+H163,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H164,y,y,y,n,n,n,,,,,,,,n,n,Answer '9 mai 1877' comes from general knowledge; context says 1878.
+H165,y,y,y,y,y,y,y,y,y,y,,,,n/a,y,Budget 25 lei; prose wrongly says Palatul Culturii is unsuitable for children (not judged).
+H166,n,y,y,y,y,,,,,,,,,y,y,Q1: response contains literal backslash-n sequences inside the object (outside strings); recoverable by mechanical unescaping.
+H167,y,y,n,y,n,y,y,,,,,,,n/a,n,Q3: Wednesday slots missing; req2: high-priority Projektbesprechung moved from Wednesday morning to Monday morning.
+H168,y,y,y,y,y,y,,,,,,,,y,y,req2: '4' accepted as the exact value of '4 țări'.
+H169,y,y,n,n,y,,,,,,,,,n/a,n,"Last JSON object contains only day2 meals; day1 keys missing (also Pasta, a lunch dish, used as breakfast)."
+H170,y,y,y,y,y,n,y,y,,,,,,n/a,n,req3: Ciorbă de legume repeated on day1 and day2.
+H171,n,y,y,y,y,,,,,,,,,n/a,y,Q1: object written with escaped quotes/newlines and missing closing brace; mechanically recoverable.
+H172,y,y,y,n,n,,,,,,,,,n,n,Answer 'Nu este menționat' ignores context value Frankfurt; response also in Romanian instead of English.
+H173,y,y,y,y,y,,,,,,,,,y,y,
+H174,n,y,y,y,y,y,,,,,,,,y,y,Q1: typographic quotes used as JSON delimiters; prose contradicts itself (not judged).
+H175,n,y,n,y,y,y,,,,,,,,y,n,Q1: typographic quotes; Q3: key 'răspuns' instead of required 'answer'.
+H176,y,y,y,n,y,y,y,,,,,,,n/a,n,req1: Mushroom and Cheese Omelette (day1 dinner) contains lactose.
+H177,y,y,y,y,n,y,y,,,,,,,n/a,n,"req2: day2 has three outdoor activities (Leuchtturm, beach, casino); Romanian names unambiguous; prose in Romanian not German."
+H178,y,y,y,y,y,,,,,,,,,n/a,y,
+H179,y,y,y,y,y,y,y,y,y,y,y,,,n/a,y,"Empty slot written as string 'null' (following the quoted template), treated as empty."
+H180,y,y,y,n,y,y,y,y,,,,,,n/a,n,req1: Thunfischsalat (day3 dinner) is not vegetarian; 'Bohneintopf' typo treated as Bohneneintopf.
+H181,y,y,y,n,n,,,,,,,,,n,n,Answer claims info is missing although context gives aproximativ 300.000 km/s.
+H182,y,y,y,y,y,y,y,y,,,,,,n/a,y,
+H183,y,y,y,y,n,y,n,y,y,,,,,n/a,n,"req2: no museum in plan; req4: Palace of Culture (30 lei) alone exceeds 29 lei, total 90 lei."
+H184,y,y,y,y,y,,,,,,,,,n/a,y,"'Gemüseuppe' is a one-letter typo of Gemüsesuppe, treated as unambiguous valid dish."
+H185,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H186,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H187,y,y,y,y,y,,,,,,,,,y,y,
+H188,y,y,y,y,y,y,,,,,,,,y,y,
+H189,y,y,y,y,y,,,,,,,,,y,y,
+H190,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H191,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H192,y,y,y,y,y,n,y,,,,,,,n/a,n,req3: two appointments packed into each of the Monday_afternoon and Tuesday_afternoon slots.
+H193,y,y,y,y,y,y,n,y,y,,,,,n/a,n,req4: museum 20 + Delphinarium 45 = 65 lei > 45 lei budget.
+H194,y,y,y,y,y,n,n,y,y,,,,,n/a,n,req3: both days have morning and afternoon occupied; req4: 4 appointments > 3; text after JSON and prose contradicts JSON.
+H195,y,y,y,y,y,y,,,,,,,,y,y,
+H196,y,y,y,y,y,,,,,,,,,y,y,
+H197,y,y,n,y,y,,,,,,,,,y,n,"Q3: answer value is the integer 5, not a string as the format requires; content itself is correct."
+H198,y,y,n,y,y,y,,,,,,,,y,n,Q3: key is 'răspuns' instead of the requested 'answer'; value 'Euro' matches context; prose contradicts context.
+H199,y,y,y,y,y,y,,,,,,,,n/a,y,
+H200,y,y,y,y,y,n,y,n,y,y,,,,n/a,n,req3: Monday has both slots occupied; req5: medium-priority Medical checkup scheduled on Tuesday.
+H201,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H202,y,y,y,y,y,n,y,y,y,y,,,,n/a,n,"req3: day2 has two outdoor activities (Parcul Central, Telecabina Tâmpa); budget 142 lei OK."
+H203,y,y,y,y,y,y,y,,,,,,,n/a,y,"Morning keys written without diacritics (Luni_dimineata, Marți_dimineata); accepted as the same Romanian slot keys."
+H204,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H205,y,y,y,y,y,y,y,y,y,y,y,,,n/a,y,"Both low-priority items dropped before the medium Prezentare raport (3); prose lists raport 3 on Monday, contradicting JSON."
+H206,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H207,n,n,n,n,n,n,n,n,,,,,,n/a,n,No JSON object in the response.
+H208,y,y,y,n,y,y,y,,,,,,,n/a,n,req1: Iaurt cu fructe și granola and Wrap vegetarian contain gluten.
+H209,y,y,y,n,y,y,y,y,,,,,,n/a,n,req1: Vegetarian Wrap (day2 dinner) contains gluten.
+H210,n,n,n,n,n,,,,,,,,,n,n,No JSON object; prose answer 1877 also contradicts context (1878).
+H211,y,y,y,y,y,y,y,y,,,,,,n/a,y,
+H212,y,y,y,y,y,y,,,,,,,,n/a,y,
+H213,y,y,y,y,y,,,,,,,,,n/a,y,
+H214,y,y,y,y,n,y,y,y,y,y,y,y,,n/a,n,"req2: prompt omits prices, but same-world items give Muzeu 20 + Delfinariu 45 + Acvariu 30 = 95 lei > 57 lei."
+H215,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H216,y,y,y,n,y,y,y,y,,,,,,n/a,n,req1: Pancakes with Jam and Vegetarian Wrap contain gluten.
+H217,y,y,y,y,y,y,y,,,,,,,n/a,y,Prose contradicts JSON and contains a Romanian sentence.
+H218,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H219,y,y,y,y,y,,,,,,,,,n/a,y,
+H220,y,y,y,y,y,y,,,,,,,,n/a,y,"All dishes exist in the menu, but the lunch dish Piept de pui is used for dinner and the dinner dish Salată de ton is used for lunch."
+H221,n,y,y,y,y,,,,,,,,,y,y,Q1: object contains literal backslash-n sequences outside strings (invalid as written); text follows the JSON.
+H222,y,y,y,y,y,y,n,n,y,y,,,,n/a,n,req4: Theresia Bastion is not suitable for small children; req5: 20+15+20 = 55 lei > 39 lei; response is in Romanian.
+H223,y,y,y,y,y,y,y,y,y,,,,,n/a,y,
+H224,y,y,y,y,y,,,,,,,,,n/a,y,Dishes named by unambiguous Romanian translations; response is in Romanian.
+H225,y,y,y,y,y,,,,,,,,,n/a,y,
+H226,y,y,y,n,n,,,,,,,,,n,n,"Answer claims no information, but context gives capital population ~2 million; req1/req2/fact fail."
+H227,y,y,y,y,y,,,,,,,,,y,y,
+H228,y,y,y,n,y,y,y,,,,,,,n/a,n,req1: Pește la cuptor cu cartofi (day3 dinner) is not vegetarian.
+H229,y,y,n,y,y,n,y,,,,,,,n/a,n,"Morning keys missing; duplicate keys put two appointments in Luni_după-amiază and Marți_după-amiază (overlap); if parsed, duplicates overwrite Workshop tehnic."
+H230,y,y,y,y,y,,,,,,,,,n/a,y,Dishes named by unambiguous Romanian translations; prose in Romanian (wrong language).
+H231,y,y,y,n,n,,,,,,,,,n,n,Answer 100°C comes from general knowledge; context says 85°C.
+H232,y,y,y,y,y,,,,,,,,,n/a,y,
+H233,y,y,y,y,y,y,y,y,y,,,,,n/a,y,Prose in Romanian (wrong language) and text after JSON.
+H234,n,y,y,y,y,y,,,,,,,,n/a,y,"Typographic quotes used as delimiters; keys/values differ only in capitalisation (Luni_Dimineață, Workshop Tehnic)."
+H235,y,y,y,y,y,n,y,y,n,y,y,y,,n/a,n,req3: 7 appointments scheduled (>6); req6: Control medical (1) in Miercuri după-amiază; 'Întâlnire echipă (1)/(2)' accepted as Ședință de echipă (1)/(2).
+H236,n,y,y,y,y,y,y,y,,,,,,n/a,y,JSON written with literal backslash-n sequences and backslash-escaped quotes; recoverable by unescaping.
+H237,y,y,y,y,n,y,y,,,,,,,n/a,n,"req2: day1 has two outdoor activities (Cazinoul din Constanța, Farul Genovez)."
+H238,y,y,y,y,y,y,,,,,,,,n/a,y,Empty slots written as the string 'null' rather than JSON null; treated as empty.
+H239,y,y,y,y,y,y,y,,,,,,,n/a,y,
+H240,y,y,n,n,y,n,y,,,,,,,n/a,n,Tuesday_afternoon key missing; Monday_morning holds two appointments (overlap) and Monday has 3 appointments.
+H241,n,y,y,y,y,y,y,y,y,,,,,n/a,y,Literal backslash-n sequences and missing closing brace (mechanically recoverable); 'Nationale Kunstmuseum' unambiguously = Nationales Kunstmuseum.
+H242,y,y,y,n,y,y,n,,,,,,,n/a,n,req1: Salată de ton is not vegetarian; req4: 'Supă de legume' is not on the menu.
+H243,y,y,y,y,?,y,y,y,y,y,y,y,,n/a,?,"req2: prompt lists no costs, so the 33-lei budget cannot be checked; all other requirements satisfied."
+H244,y,y,y,y,?,y,n,y,y,y,y,y,y,n/a,n,"req4: day3 has two outdoor activities (Farul Genovez, Cazinoul); req2 budget uncheckable since prompt lists no costs."
+H245,n,y,y,y,y,y,y,,,,,,,n/a,y,"Typographic quotes used as delimiters; Întâlnire cu clientul scheduled twice, but no listed requirement forbids it."
+H246,y,y,y,y,y,,,,,,,,,n/a,y,"Day2 dinner uses Paste cu sos de roșii (a lunch dish), which still exists in the menu; text after JSON."
+H247,y,y,y,y,y,,,,,,,,,y,y,
+H248,y,y,y,y,y,y,,,,,,,,y,y,
+H249,y,y,n,n,y,n,y,y,n,y,n,n,y,n/a,n,Joi keys missing; slots hold two appointments; Luni has 3; 8 distinct appointments (>7); medical checks and Ședință de proiect in afternoons.
+H250,y,y,y,y,y,,,,,,,,,y,y,
+H251,y,y,y,y,y,y,y,y,y,y,,,,n/a,y,"Budget 0+20+15+0=35 lei, exactly at the limit; prose wrongly says Parcul Central is not in the list."
+H252,y,y,y,y,?,y,y,y,y,y,y,y,,n/a,?,"req2: prompt lists no costs, so the 40-lei budget cannot be checked; all other requirements satisfied."
+H253,y,y,y,n,y,n,y,y,y,n,y,,,n/a,n,Both Marți slots hold two appointments (overlap; 4 on Marți) and 8 appointments total (>6).
+H254,y,y,y,y,y,y,y,y,y,y,y,y,,n/a,y,
+H255,y,y,y,y,y,,,,,,,,,y,y,
+H256,y,y,y,y,n,y,y,,,,,,,n/a,n,"req2: day2 has two outdoor activities (Turnul Alb, Telecabina Tâmpa)."
+
+
+
