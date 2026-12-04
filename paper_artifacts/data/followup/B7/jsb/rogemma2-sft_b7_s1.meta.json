@@ -1,0 +1,20 @@
+{
+ "model": "/mnt/bmorariu/merged_models/rogemma2-sft_b7_s1",
+ "tokenizer": "/mnt/bmorariu/models/OpenLLM-Ro__RoGemma2-9b-Instruct-2025-04-23@7236b92997983de8d8225ab59f5e7425e79bde0c",
+ "tokenizer_sha256": "feaf94c1382b6eb650620b5128f31005ce6a75856b07f9650a9a7717ca5d8622",
+ "chat_template_sha256": "ecd6ae513fe103f0eb62e8ab5bfa8d0fe45c1074fa398b089c93a7e70c15cfd6",
+ "n": 1804,
+ "bos_count_hist": {
+  "1": 1804
+ },
+ "prompt_set": "perseed",
+ "max_tokens": 2048,
+ "stop_token_ids": [
+  107
+ ],
+ "greedy": true,
+ "prompt_input": "token_ids",
+ "vllm": "0.24.0",
+ "transformers": "5.20.2"
+}
+

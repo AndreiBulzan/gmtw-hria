@@ -27,7 +27,7 @@ from fstats import mean, signflip_p, task_boot_ci, two_level_ci  # noqa: E402
 
 F = HERE.parent
 REPO = HERE.parents[2]
-STORE = pathlib.Path("/mnt/DE01/Groundtruth/bmorariu/followup_runs")
+STORE = pathlib.Path("/mnt/bmorariu/followup_runs")
 SUB = json.loads((F / "A2/A2_subset_ids.json").read_text())
 T = {"_ro_arc_challenge": ("ARC", "acc_norm,none"), "_ro_mmlu": ("MMLU", "acc,none"),
      "_ro_winogrande": ("Winogrande", "acc,none"), "_ro_hellaswag": ("HellaSwag", "acc_norm,none"),

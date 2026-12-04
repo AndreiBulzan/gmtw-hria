@@ -15,7 +15,7 @@ TOK="$STORE/models/$BASE"
 N="${KEY}_4kv2_s${SEED}_paperbase_aligned"; OUT="$REPO/results/followup/JSB/paperbase"
 [ -f "$OUT/$N.meta.json" ] && { echo "have $N"; exit 0; }
 (cd "$REPO" && "$E/gpu/bin/python" "$C/jsb_eval.py" --model-path "$STORE/merged_models/${KEY}_4kv2_s${SEED}" \
-   --tokenizer-path "$TOK" --name "$N" --out "$OUT" --prompt-set paperbase --align-stop-token) > "OUT/N.log" 2>&1
+   --tokenizer-path "$TOK" --name "$N" --out "$OUT" --prompt-set paperbase --align-stop-token) > "$OUT/$N.log" 2>&1
 echo "$N DONE"
 
 

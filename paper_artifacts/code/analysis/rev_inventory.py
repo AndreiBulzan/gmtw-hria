@@ -15,7 +15,7 @@ sys.path.insert(0, str(HERE))
 import interim_analysis as ia  # noqa: E402
 
 
-M = pathlib.Path("/mnt/DE01/Groundtruth/bmorariu/models")
+M = pathlib.Path("/mnt/bmorariu/models")
 REPOS = ["meta-llama__Llama-3.1-8B-Instruct", "meta-llama__Meta-Llama-3-8B-Instruct", "google__gemma-2-9b-it",
          "google__gemma-7b-it", "OpenLLM-Ro__RoLlama3.1-8b-Instruct-DPO-2025-04-23",
          "OpenLLM-Ro__RoLlama3-8b-Instruct-DPO-2025-04-23", "OpenLLM-Ro__RoGemma2-9b-Instruct-DPO-2025-04-23",

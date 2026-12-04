@@ -6,7 +6,7 @@ set -euo pipefail
 : "${GPU:?}"
 KEY="$1"
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/../../.." && pwd)"; C="$REPO/results/followup/code"
-E=/data/workspace/bmorariu/followup_envs; M=/mnt/DE01/Groundtruth/bmorariu/models
+E=/data/workspace/bmorariu/followup_envs; M=/mnt/bmorariu/models
 export CUDA_VISIBLE_DEVICES="$GPU" HF_HOME=/tmp/bm_hf_home VLLM_USE_FLASHINFER_SAMPLER=0 TOKENIZERS_PARALLELISM=false
 case "$KEY" in
   rollama31-dpo) MODEL=$M/OpenLLM-Ro__RoLlama3.1-8b-Instruct-DPO-2025-04-23@2257eac4e5089508568ce5e7a720c819f86b59db ;;
@@ -25,7 +25,7 @@ for stop in aligned shipped; do
   [ -f "$OUT/$N.meta.json" ] && continue
   flag=""; [ "$stop" = aligned ] && flag="--align-stop-token"
   (cd "$REPO" && "$E/gpu/bin/python" "$C/jsb_eval.py" --model-path "$MODEL" --name "$N" --out "$OUT" \
-     --prompt-set paperbase $flag) > "OUT/N.log" 2>&1
+     --prompt-set paperbase $flag) > "$OUT/$N.log" 2>&1
 done
 echo "paperbase $KEY DONE"
 

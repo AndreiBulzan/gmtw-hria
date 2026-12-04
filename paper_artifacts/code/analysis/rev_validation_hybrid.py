@@ -216,14 +216,14 @@ function render(){
  const c=document.getElementById('items');c.innerHTML='';
  items.forEach((it,n)=>{
   const d=document.createElement('div');d.className='card';d.id=it.item;
-  let h=`<h3>${n+1} / ${items.length} &mdash; it.item</h3><divclass="meta">language:<b>{it.language}</b> &middot; task: <b>${it.family}</b></div>`;
+  let h=`<h3>${n+1} / ${items.length} &mdash; ${it.item}</h3><divclass="meta">language:<b>${it.language}</b> &middot; task: <b>${it.family}</b></div>`;
   h+=`<details><summary>Prompt (what the model saw)</summary><pre>${esc(it.prompt)}</pre></details>`;
   h+=`<div><b>Response</b></div><pre>${esc(it.response)}</pre>`;
   it.questions.forEach(q=>{
    const v=(st[it.item]||{})[q.key]||'';
-   h+=`<div class="q">${esc(q.text)}<br>`+['y','n','?'].map(o=>`<label><input type="radio" name="${it.item}|q.key"value="{o}" ${v===o?'checked':''}> ${o}</label>`).join('')+`</div>`;
+   h+=`<div class="q">${esc(q.text)}<br>`+['y','n','?'].map(o=>`<label><input type="radio" name="${it.item}|${q.key}" value="${o}" ${v===o?'checked':''}> ${o}</label>`).join('')+`</div>`;
   });
-  h+=`<textarea placeholder="note (optional; required for ?)" data-note="it.item">{esc((st[it.item]||{}).__note||'')}</textarea>`;
+  h+=`<textarea placeholder="note (optional; required for ?)" data-note="${it.item}">${esc((st[it.item]||{}).__note||'')}</textarea>`;
   d.innerHTML=h;c.appendChild(d);
  });
  c.querySelectorAll('input[type=radio]').forEach(r=>r.onchange=e=>{const [i,k]=e.target.name.split('|');(st[i]=st[i]||{})[k]=e.target.value;save();});
@@ -397,8 +397,8 @@ def finalize(args):
         w.writeheader()
         w.writerows(rows)
     (V / "validation_numbers.json").write_text(json.dumps(nums, indent=1))
-    names = {"J": "J (task fully solved)", "S": "S (keys and types)", "R0": "R0 (valid as written)",
-             "Rr": "Rr (recoverable)", "requirement": "Individual requirements", "QA": "Factual answer"}
+    names = {"J": "$J$ (task fully solved)", "S": "$S$ (keys and types)", "R0": "$R_0$ (valid as written)",
+         "Rr": "$R_r$ (recoverable)", "requirement": "Individual requirements", "QA": "Factual answer"}
     tex = [" & ".join([names[r["judgment"]], str(r["n"]), f"{r['agreement']:.3f}", f"{r['kappa']:.3f}\\,\\ci{{{r['kappa_ci'][1:-1].split(', ')[0]}}}{{{r['kappa_ci'][1:-1].split(', ')[1]}}}",
                        f"{r['evaluator_FPR']:.3f}", f"{r['evaluator_FNR']:.3f}", str(r["n_changed_from_evaluator"])]) + " \\\\"
            for r in rows]

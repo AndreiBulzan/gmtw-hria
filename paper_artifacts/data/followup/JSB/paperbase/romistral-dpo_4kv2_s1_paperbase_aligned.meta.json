@@ -1,0 +1,20 @@
+{
+ "model": "/mnt/bmorariu/merged_models/romistral-dpo_4kv2_s1",
+ "tokenizer": "/mnt/bmorariu/models/OpenLLM-Ro__RoMistral-7b-Instruct-DPO-2025-04-23@a4149942a6c450d895adaf2f5c1056b2678d1104",
+ "tokenizer_sha256": "84306948ef9987a30221191eeb79abf49f0bac817b0fe85314607d43ef0f7f5c",
+ "chat_template_sha256": "7c1bba1675e657adc697a06d00b8e831745a79189f7533535f83f509774c79d0",
+ "n": 1804,
+ "bos_count_hist": {
+  "1": 1804
+ },
+ "prompt_set": "paperbase",
+ "max_tokens": 2048,
+ "stop_token_ids": [
+  2
+ ],
+ "greedy": true,
+ "prompt_input": "token_ids",
+ "vllm": "0.24.0",
+ "transformers": "5.20.2"
+}
+

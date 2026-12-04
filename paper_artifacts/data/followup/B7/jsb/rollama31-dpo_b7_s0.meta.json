@@ -1,0 +1,19 @@
+{
+ "model": "/mnt/bmorariu/merged_models/rollama31-dpo_b7_s0",
+ "tokenizer": "/mnt/bmorariu/models/OpenLLM-Ro__RoLlama3.1-8b-Instruct-DPO-2025-04-23@2257eac4e5089508568ce5e7a720c819f86b59db",
+ "tokenizer_sha256": "04cda9abd6751f5cb4736d897d1621f171924fb7cd0fb1814d9020d4e9c05480",
+ "chat_template_sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+ "n": 1804,
+ "bos_count_hist": {
+  "1": 1804
+ },
+ "max_tokens": 2048,
+ "stop_token_ids": [
+  128009
+ ],
+ "greedy": true,
+ "prompt_input": "token_ids",
+ "vllm": "0.24.0",
+ "transformers": "5.20.2"
+}
+

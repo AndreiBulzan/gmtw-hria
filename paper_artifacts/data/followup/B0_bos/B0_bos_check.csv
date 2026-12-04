@@ -1,0 +1,108 @@
+family,repo_id,commit,template_mode,instance_id,new_path_bos,old_path_bos,first_tokens_new,n_tokens
+Llama-3.1,OpenLLM-Ro/RoLlama3.1-8b-Instruct-DPO-2025-04-23,2257eac4e508,native,travel_000000,1,2,<|begin_of_text|> <|start_header_id|> system <|end_header_id|>,416
+Llama-3.1,OpenLLM-Ro/RoLlama3.1-8b-Instruct-DPO-2025-04-23,2257eac4e508,native,travel_000001,1,2,<|begin_of_text|> <|start_header_id|> system <|end_header_id|>,467
+Llama-3.1,OpenLLM-Ro/RoLlama3.1-8b-Instruct-DPO-2025-04-23,2257eac4e508,native,travel_000002,1,2,<|begin_of_text|> <|start_header_id|> system <|end_header_id|>,429
+Llama-3.1,OpenLLM-Ro/RoLlama3.1-8b-Instruct-DPO-2025-04-23,2257eac4e508,native,travel_000003,1,2,<|begin_of_text|> <|start_header_id|> system <|end_header_id|>,450
+Llama-3.1,OpenLLM-Ro/RoLlama3.1-8b-Instruct-DPO-2025-04-23,2257eac4e508,native,travel_000004,1,2,<|begin_of_text|> <|start_header_id|> system <|end_header_id|>,447
+Llama-3.1,OpenLLM-Ro/RoLlama3.1-8b-Instruct-DPO-2025-04-23,2257eac4e508,none,travel_000000,1,1,<|begin_of_text|> Ai Ġ 3,382
+Llama-3.1,OpenLLM-Ro/RoLlama3.1-8b-Instruct-DPO-2025-04-23,2257eac4e508,none,travel_000001,1,1,<|begin_of_text|> Ai Ġ 2,433
+Llama-3.1,OpenLLM-Ro/RoLlama3.1-8b-Instruct-DPO-2025-04-23,2257eac4e508,none,travel_000002,1,1,<|begin_of_text|> Ai Ġ 2,395
+Llama-3.1,OpenLLM-Ro/RoLlama3.1-8b-Instruct-DPO-2025-04-23,2257eac4e508,none,travel_000003,1,1,<|begin_of_text|> Ai Ġ 2,416
+Llama-3.1,OpenLLM-Ro/RoLlama3.1-8b-Instruct-DPO-2025-04-23,2257eac4e508,none,travel_000004,1,1,<|begin_of_text|> Ai Ġ 3,413
+Llama-3,OpenLLM-Ro/RoLlama3-8b-Instruct-DPO-2025-04-23,466399be2655,native,travel_000000,1,2,<|begin_of_text|> <|start_header_id|> user <|end_header_id|>,391
+Llama-3,OpenLLM-Ro/RoLlama3-8b-Instruct-DPO-2025-04-23,466399be2655,native,travel_000001,1,2,<|begin_of_text|> <|start_header_id|> user <|end_header_id|>,442
+Llama-3,OpenLLM-Ro/RoLlama3-8b-Instruct-DPO-2025-04-23,466399be2655,native,travel_000002,1,2,<|begin_of_text|> <|start_header_id|> user <|end_header_id|>,404
+Llama-3,OpenLLM-Ro/RoLlama3-8b-Instruct-DPO-2025-04-23,466399be2655,native,travel_000003,1,2,<|begin_of_text|> <|start_header_id|> user <|end_header_id|>,425
+Llama-3,OpenLLM-Ro/RoLlama3-8b-Instruct-DPO-2025-04-23,466399be2655,native,travel_000004,1,2,<|begin_of_text|> <|start_header_id|> user <|end_header_id|>,422
+Llama-3,OpenLLM-Ro/RoLlama3-8b-Instruct-DPO-2025-04-23,466399be2655,none,travel_000000,1,1,<|begin_of_text|> Ai Ġ 3,382
+Llama-3,OpenLLM-Ro/RoLlama3-8b-Instruct-DPO-2025-04-23,466399be2655,none,travel_000001,1,1,<|begin_of_text|> Ai Ġ 2,433
+Llama-3,OpenLLM-Ro/RoLlama3-8b-Instruct-DPO-2025-04-23,466399be2655,none,travel_000002,1,1,<|begin_of_text|> Ai Ġ 2,395
+Llama-3,OpenLLM-Ro/RoLlama3-8b-Instruct-DPO-2025-04-23,466399be2655,none,travel_000003,1,1,<|begin_of_text|> Ai Ġ 2,416
+Llama-3,OpenLLM-Ro/RoLlama3-8b-Instruct-DPO-2025-04-23,466399be2655,none,travel_000004,1,1,<|begin_of_text|> Ai Ġ 3,413
+Mistral (DPO),OpenLLM-Ro/RoMistral-7b-Instruct-DPO-2025-04-23,a4149942a6c4,native,travel_000000,1,2,<s> [INST] ▁A i,439
+Mistral (DPO),OpenLLM-Ro/RoMistral-7b-Instruct-DPO-2025-04-23,a4149942a6c4,native,travel_000001,1,2,<s> [INST] ▁A i,494
+Mistral (DPO),OpenLLM-Ro/RoMistral-7b-Instruct-DPO-2025-04-23,a4149942a6c4,native,travel_000002,1,2,<s> [INST] ▁A i,456
+Mistral (DPO),OpenLLM-Ro/RoMistral-7b-Instruct-DPO-2025-04-23,a4149942a6c4,native,travel_000003,1,2,<s> [INST] ▁A i,475
+Mistral (DPO),OpenLLM-Ro/RoMistral-7b-Instruct-DPO-2025-04-23,a4149942a6c4,native,travel_000004,1,2,<s> [INST] ▁A i,473
+Mistral (DPO),OpenLLM-Ro/RoMistral-7b-Instruct-DPO-2025-04-23,a4149942a6c4,none,travel_000000,1,1,<s> ▁A i ▁,436
+Mistral (DPO),OpenLLM-Ro/RoMistral-7b-Instruct-DPO-2025-04-23,a4149942a6c4,none,travel_000001,1,1,<s> ▁A i ▁,491
+Mistral (DPO),OpenLLM-Ro/RoMistral-7b-Instruct-DPO-2025-04-23,a4149942a6c4,none,travel_000002,1,1,<s> ▁A i ▁,453
+Mistral (DPO),OpenLLM-Ro/RoMistral-7b-Instruct-DPO-2025-04-23,a4149942a6c4,none,travel_000003,1,1,<s> ▁A i ▁,472
+Mistral (DPO),OpenLLM-Ro/RoMistral-7b-Instruct-DPO-2025-04-23,a4149942a6c4,none,travel_000004,1,1,<s> ▁A i ▁,470
+Mistral (SFT),OpenLLM-Ro/RoMistral-7b-Instruct-2025-04-23,2792fc0278e4,native,travel_000000,1,2,<s> [INST] ▁A i,439
+Mistral (SFT),OpenLLM-Ro/RoMistral-7b-Instruct-2025-04-23,2792fc0278e4,native,travel_000001,1,2,<s> [INST] ▁A i,494
+Mistral (SFT),OpenLLM-Ro/RoMistral-7b-Instruct-2025-04-23,2792fc0278e4,native,travel_000002,1,2,<s> [INST] ▁A i,456
+Mistral (SFT),OpenLLM-Ro/RoMistral-7b-Instruct-2025-04-23,2792fc0278e4,native,travel_000003,1,2,<s> [INST] ▁A i,475
+Mistral (SFT),OpenLLM-Ro/RoMistral-7b-Instruct-2025-04-23,2792fc0278e4,native,travel_000004,1,2,<s> [INST] ▁A i,473
+Mistral (SFT),OpenLLM-Ro/RoMistral-7b-Instruct-2025-04-23,2792fc0278e4,none,travel_000000,1,1,<s> ▁A i ▁,436
+Mistral (SFT),OpenLLM-Ro/RoMistral-7b-Instruct-2025-04-23,2792fc0278e4,none,travel_000001,1,1,<s> ▁A i ▁,491
+Mistral (SFT),OpenLLM-Ro/RoMistral-7b-Instruct-2025-04-23,2792fc0278e4,none,travel_000002,1,1,<s> ▁A i ▁,453
+Mistral (SFT),OpenLLM-Ro/RoMistral-7b-Instruct-2025-04-23,2792fc0278e4,none,travel_000003,1,1,<s> ▁A i ▁,472
+Mistral (SFT),OpenLLM-Ro/RoMistral-7b-Instruct-2025-04-23,2792fc0278e4,none,travel_000004,1,1,<s> ▁A i ▁,470
+Gemma-2 (DPO),OpenLLM-Ro/RoGemma2-9b-Instruct-DPO-2025-04-23,c6045617d4b8,native,travel_000000,1,2,"<bos> <start_of_turn> user 
+",343
+Gemma-2 (DPO),OpenLLM-Ro/RoGemma2-9b-Instruct-DPO-2025-04-23,c6045617d4b8,native,travel_000001,1,2,"<bos> <start_of_turn> user 
+",386
+Gemma-2 (DPO),OpenLLM-Ro/RoGemma2-9b-Instruct-DPO-2025-04-23,c6045617d4b8,native,travel_000002,1,2,"<bos> <start_of_turn> user 
+",356
+Gemma-2 (DPO),OpenLLM-Ro/RoGemma2-9b-Instruct-DPO-2025-04-23,c6045617d4b8,native,travel_000003,1,2,"<bos> <start_of_turn> user 
+",368
+Gemma-2 (DPO),OpenLLM-Ro/RoGemma2-9b-Instruct-DPO-2025-04-23,c6045617d4b8,native,travel_000004,1,2,"<bos> <start_of_turn> user 
+",370
+Gemma-2 (DPO),OpenLLM-Ro/RoGemma2-9b-Instruct-DPO-2025-04-23,c6045617d4b8,none,travel_000000,1,1,<bos> Ai ▁ 3,336
+Gemma-2 (DPO),OpenLLM-Ro/RoGemma2-9b-Instruct-DPO-2025-04-23,c6045617d4b8,none,travel_000001,1,1,<bos> Ai ▁ 2,379
+Gemma-2 (DPO),OpenLLM-Ro/RoGemma2-9b-Instruct-DPO-2025-04-23,c6045617d4b8,none,travel_000002,1,1,<bos> Ai ▁ 2,349
+Gemma-2 (DPO),OpenLLM-Ro/RoGemma2-9b-Instruct-DPO-2025-04-23,c6045617d4b8,none,travel_000003,1,1,<bos> Ai ▁ 2,361
+Gemma-2 (DPO),OpenLLM-Ro/RoGemma2-9b-Instruct-DPO-2025-04-23,c6045617d4b8,none,travel_000004,1,1,<bos> Ai ▁ 3,363
+Gemma-2 (SFT),OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23,7236b9299798,native,travel_000000,1,2,"<bos> <start_of_turn> user 
+",343
+Gemma-2 (SFT),OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23,7236b9299798,native,travel_000001,1,2,"<bos> <start_of_turn> user 
+",386
+Gemma-2 (SFT),OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23,7236b9299798,native,travel_000002,1,2,"<bos> <start_of_turn> user 
+",356
+Gemma-2 (SFT),OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23,7236b9299798,native,travel_000003,1,2,"<bos> <start_of_turn> user 
+",368
+Gemma-2 (SFT),OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23,7236b9299798,native,travel_000004,1,2,"<bos> <start_of_turn> user 
+",370
+Gemma-2 (SFT),OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23,7236b9299798,none,travel_000000,1,1,<bos> Ai ▁ 3,336
+Gemma-2 (SFT),OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23,7236b9299798,none,travel_000001,1,1,<bos> Ai ▁ 2,379
+Gemma-2 (SFT),OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23,7236b9299798,none,travel_000002,1,1,<bos> Ai ▁ 2,349
+Gemma-2 (SFT),OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23,7236b9299798,none,travel_000003,1,1,<bos> Ai ▁ 2,361
+Gemma-2 (SFT),OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23,7236b9299798,none,travel_000004,1,1,<bos> Ai ▁ 3,363
+Gemma-1,OpenLLM-Ro/RoGemma-7b-Instruct-DPO,de304fdd261f,native,travel_000000,1,2,"<bos> <start_of_turn> user 
+",344
+Gemma-1,OpenLLM-Ro/RoGemma-7b-Instruct-DPO,de304fdd261f,native,travel_000001,1,2,"<bos> <start_of_turn> user 
+",387
+Gemma-1,OpenLLM-Ro/RoGemma-7b-Instruct-DPO,de304fdd261f,native,travel_000002,1,2,"<bos> <start_of_turn> user 
+",357
+Gemma-1,OpenLLM-Ro/RoGemma-7b-Instruct-DPO,de304fdd261f,native,travel_000003,1,2,"<bos> <start_of_turn> user 
+",369
+Gemma-1,OpenLLM-Ro/RoGemma-7b-Instruct-DPO,de304fdd261f,native,travel_000004,1,2,"<bos> <start_of_turn> user 
+",371
+Gemma-1,OpenLLM-Ro/RoGemma-7b-Instruct-DPO,de304fdd261f,none,travel_000000,1,1,<bos> Ai ▁ 3,336
+Gemma-1,OpenLLM-Ro/RoGemma-7b-Instruct-DPO,de304fdd261f,none,travel_000001,1,1,<bos> Ai ▁ 2,379
+Gemma-1,OpenLLM-Ro/RoGemma-7b-Instruct-DPO,de304fdd261f,none,travel_000002,1,1,<bos> Ai ▁ 2,349
+Gemma-1,OpenLLM-Ro/RoGemma-7b-Instruct-DPO,de304fdd261f,none,travel_000003,1,1,<bos> Ai ▁ 2,361
+Gemma-1,OpenLLM-Ro/RoGemma-7b-Instruct-DPO,de304fdd261f,none,travel_000004,1,1,<bos> Ai ▁ 3,363
+Llama-2,OpenLLM-Ro/RoLlama2-7b-Instruct,a65d9b4afac4,native,travel_000000,1,2,<s> [ INST ],516
+Llama-2,OpenLLM-Ro/RoLlama2-7b-Instruct,a65d9b4afac4,native,travel_000001,1,2,<s> [ INST ],566
+Llama-2,OpenLLM-Ro/RoLlama2-7b-Instruct,a65d9b4afac4,native,travel_000002,1,2,<s> [ INST ],531
+Llama-2,OpenLLM-Ro/RoLlama2-7b-Instruct,a65d9b4afac4,native,travel_000003,1,2,<s> [ INST ],546
+Llama-2,OpenLLM-Ro/RoLlama2-7b-Instruct,a65d9b4afac4,native,travel_000004,1,2,<s> [ INST ],544
+Llama-2,OpenLLM-Ro/RoLlama2-7b-Instruct,a65d9b4afac4,none,travel_000000,1,1,<s> ▁A i ▁,431
+Llama-2,OpenLLM-Ro/RoLlama2-7b-Instruct,a65d9b4afac4,none,travel_000001,1,1,<s> ▁A i ▁,481
+Llama-2,OpenLLM-Ro/RoLlama2-7b-Instruct,a65d9b4afac4,none,travel_000002,1,1,<s> ▁A i ▁,446
+Llama-2,OpenLLM-Ro/RoLlama2-7b-Instruct,a65d9b4afac4,none,travel_000003,1,1,<s> ▁A i ▁,461
+Llama-2,OpenLLM-Ro/RoLlama2-7b-Instruct,a65d9b4afac4,none,travel_000004,1,1,<s> ▁A i ▁,459
+Mistral parent,mistralai/Mistral-7B-Instruct-v0.3,c170c708c41d,native,travel_000000,1,2,<s> [INST] ▁A i,438
+Mistral parent,mistralai/Mistral-7B-Instruct-v0.3,c170c708c41d,native,travel_000001,1,2,<s> [INST] ▁A i,493
+Mistral parent,mistralai/Mistral-7B-Instruct-v0.3,c170c708c41d,native,travel_000002,1,2,<s> [INST] ▁A i,455
+Mistral parent,mistralai/Mistral-7B-Instruct-v0.3,c170c708c41d,native,travel_000003,1,2,<s> [INST] ▁A i,474
+Mistral parent,mistralai/Mistral-7B-Instruct-v0.3,c170c708c41d,native,travel_000004,1,2,<s> [INST] ▁A i,472
+Mistral parent,mistralai/Mistral-7B-Instruct-v0.3,c170c708c41d,none,travel_000000,1,1,<s> ▁A i ▁,436
+Mistral parent,mistralai/Mistral-7B-Instruct-v0.3,c170c708c41d,none,travel_000001,1,1,<s> ▁A i ▁,491
+Mistral parent,mistralai/Mistral-7B-Instruct-v0.3,c170c708c41d,none,travel_000002,1,1,<s> ▁A i ▁,453
+Mistral parent,mistralai/Mistral-7B-Instruct-v0.3,c170c708c41d,none,travel_000003,1,1,<s> ▁A i ▁,472
+Mistral parent,mistralai/Mistral-7B-Instruct-v0.3,c170c708c41d,none,travel_000004,1,1,<s> ▁A i ▁,470
+
+

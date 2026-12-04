@@ -1,0 +1,22 @@
+date          2026-10-27T21:30:56+01:00
+model         /mnt/bmorariu/models/google__gemma-2-9b-it@11c9b309abf73637e4b6f9a3fa1e92e615547819
+name          base_p-gemma2-it_raw_lim
+harness_head  77e8ac48c750b661e2cf1f48085e4a4181406ed1
+harness_dirty 0 modified files
+rungs         0 1 3 5 10 25
+limit         2000
+batch_size    16
+seed          1234
+tokenizer      /mnt/bmorariu/models/google__gemma-2-9b-it@11c9b309abf73637e4b6f9a3fa1e92e615547819
+attn_impl      eager
+chat_template  off
+dynamo         disabled (TORCHDYNAMO_DISABLE=1)
+gpu           NVIDIA A100-SXM4-80GB
+--- versions ---
+torch          2.11.0+cu129
+transformers   4.53.2
+datasets       5.0.0
+accelerate     1.15.0
+lm_eval        unavailable (AttributeError)
+
+

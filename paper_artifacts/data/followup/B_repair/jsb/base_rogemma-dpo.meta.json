@@ -1,0 +1,19 @@
+{
+ "model": "/mnt/bmorariu/models/OpenLLM-Ro__RoGemma-7b-Instruct-DPO@de304fdd261f0c329f7d86eb56ab3a99f3b7c778",
+ "tokenizer": "/mnt/bmorariu/models/OpenLLM-Ro__RoGemma-7b-Instruct-DPO@de304fdd261f0c329f7d86eb56ab3a99f3b7c778",
+ "tokenizer_sha256": "feaf94c1382b6eb650620b5128f31005ce6a75856b07f9650a9a7717ca5d8622",
+ "chat_template_sha256": "e76222d313fcd2948b0f9f3b0f10b04c498d0ca1b905055e42ff0fc4eacb6ad1",
+ "n": 1804,
+ "bos_count_hist": {
+  "1": 1804
+ },
+ "max_tokens": 2048,
+ "stop_token_ids": [
+  107
+ ],
+ "greedy": true,
+ "prompt_input": "token_ids",
+ "vllm": "0.24.0",
+ "transformers": "5.20.2"
+}
+

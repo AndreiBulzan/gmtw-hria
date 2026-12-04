@@ -51,7 +51,7 @@ else
     (cd "$RS" && "$E/train/bin/python" configs/train_lora.py --config "configs/$CFG" \
        --data corpus/train_mix_4k_v2.jsonl --val-data corpus/train_mix_4k_v2.val.jsonl \
        --output "$ADIR" --run-name "$NAME" --seed "$SEED" --base-model "$BASE") \
-       > "OUT/trainlogs/NAME.log" 2>&1
+       > "$OUT/train_logs/$NAME.log" 2>&1
   fi
   "$E/train/bin/python" - "$ADIR/final" "$OUT/train_logs/${NAME}.adapter.json" <<'PY'
 import hashlib, json, pathlib, sys

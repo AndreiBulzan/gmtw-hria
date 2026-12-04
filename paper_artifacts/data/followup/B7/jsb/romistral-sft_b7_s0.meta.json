@@ -1,0 +1,20 @@
+{
+ "model": "/mnt/bmorariu/merged_models/romistral-sft_b7_s0",
+ "tokenizer": "/mnt/bmorariu/models/OpenLLM-Ro__RoMistral-7b-Instruct-2025-04-23@2792fc0278e4b46fe5518614222a70c2ea2a3bf2",
+ "tokenizer_sha256": "84306948ef9987a30221191eeb79abf49f0bac817b0fe85314607d43ef0f7f5c",
+ "chat_template_sha256": "7c1bba1675e657adc697a06d00b8e831745a79189f7533535f83f509774c79d0",
+ "n": 1804,
+ "bos_count_hist": {
+  "1": 1804
+ },
+ "prompt_set": "perseed",
+ "max_tokens": 2048,
+ "stop_token_ids": [
+  2
+ ],
+ "greedy": true,
+ "prompt_input": "token_ids",
+ "vllm": "0.24.0",
+ "transformers": "5.20.2"
+}
+

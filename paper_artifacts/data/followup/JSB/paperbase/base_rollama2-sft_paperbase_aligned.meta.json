@@ -1,0 +1,20 @@
+{
+ "model": "/mnt/bmorariu/models/OpenLLM-Ro__RoLlama2-7b-Instruct@a65d9b4afac440b13a28572641ff632cec425584",
+ "tokenizer": "/mnt/bmorariu/models/OpenLLM-Ro__RoLlama2-7b-Instruct@a65d9b4afac440b13a28572641ff632cec425584",
+ "tokenizer_sha256": "d64570557cb3a84ef41b71788b7743e9968bcbd6672b34e4a4b5b6d35941d64f",
+ "chat_template_sha256": "d4558b76f038e9c1f32ae5a4ab9174e66b90efc95ddf526e2acaaa8c316de742",
+ "n": 1804,
+ "bos_count_hist": {
+  "1": 1804
+ },
+ "prompt_set": "paperbase",
+ "max_tokens": 2048,
+ "stop_token_ids": [
+  2
+ ],
+ "greedy": true,
+ "prompt_input": "token_ids",
+ "vllm": "0.24.0",
+ "transformers": "5.20.2"
+}
+

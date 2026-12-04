@@ -35,8 +35,8 @@ from rev_validation_hybrid import (HV, REPO, V, ai_label, boot, judgments, kappa
 
 F = HERE.parent
 GROUPS = ["B_repair/rescored", "B3/rescored", "R1_xling/rescored", "B2/rescored"]
-NAMES = {"J": "J (task fully solved)", "S": "S (keys and types)", "R0": "R0 (valid as written)",
-         "Rr": "Rr (recoverable)", "requirement": "Individual requirements", "QA": "Factual answer"}
+NAMES = {"J": "$J$ (task fully solved)", "S": "$S$ (keys and types)", "R0": "$R_0$ (valid as written)",
+         "Rr": "$R_r$ (recoverable)", "requirement": "Individual requirements", "QA": "Factual answer"}
 
 
 

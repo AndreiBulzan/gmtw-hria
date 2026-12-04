@@ -1,0 +1,24 @@
+{
+ "model": "/mnt/bmorariu/models/meta-llama__Llama-3.1-8B-Instruct@0e9e39f249a16976918f6564b8830bc894c89659",
+ "revision": null,
+ "tokenizer": "/mnt/bmorariu/models/meta-llama__Llama-3.1-8B-Instruct@0e9e39f249a16976918f6564b8830bc894c89659",
+ "tokenizer_sha256": "a9e49c2cf184a494519e5269f1227d37713adb89209665f13772bcd82262f0ec",
+ "template_mode": "native",
+ "template_from": null,
+ "template_from_revision": null,
+ "chat_template_sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+ "prompt_input": "token_ids",
+ "max_tokens": 4096,
+ "seed": 0,
+ "dtype": "bfloat16",
+ "vllm": "0.24.0",
+ "transformers": "5.20.2",
+ "stop_token_ids": [
+  128009
+ ],
+ "n": 500,
+ "bos_count_hist": {
+  "1": 500
+ }
+}
+

@@ -6,7 +6,7 @@ set -euo pipefail
 KEY="$1"
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/../../.." && pwd)"
 RS="$REPO/repair_study"; C="$REPO/results/followup/code"; E=/data/workspace/bmorariu/followup_envs
-M=/mnt/DE01/Groundtruth/bmorariu/models
+M=/mnt/bmorariu/models
 export CUDA_VISIBLE_DEVICES="$GPU" HF_HOME=/tmp/bm_hf_home VLLM_USE_FLASHINFER_SAMPLER=0 TOKENIZERS_PARALLELISM=false
 case "$KEY" in
   rollama31-dpo) MODEL=$M/OpenLLM-Ro__RoLlama3.1-8b-Instruct-DPO-2025-04-23@2257eac4e5089508568ce5e7a720c819f86b59db ;;
@@ -27,7 +27,7 @@ for pair in "500:standard:data/gmtw_ro_v0.jsonl" "300:adversarial:data/gmtw_ro_h
   N="base_${KEY}_constrained_${split}"; O="$OUT/gmtw/${N}_outputs.jsonl"
   if [ ! -s "$O" ]; then
     (cd "$REPO" && "$E/gpu/bin/python" "$C/b5_generate.py" "$inst" "$OUT/schemas_${split}.json" \
-       --model-path "$MODEL" --output "$O") > "OUT/gmtw/N.log" 2>&1
+       --model-path "$MODEL" --output "$O") > "$OUT/gmtw/$N.log" 2>&1
   fi
   if [ ! -f "$OUT/rescored/$N/summary.json" ]; then
     rm -rf "$OUT/rescored/$N"

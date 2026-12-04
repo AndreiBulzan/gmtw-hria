@@ -115,7 +115,7 @@ proxy_eval() {  # proxy_eval <model_dir> <name>: MMLU + GSM8k 5-shot, LIMIT 2000
   ( export PATH="$E/rollm/bin:$PATH" HF_DATASETS_CACHE=/tmp/bm_hf_home/datasets
     ROLLM="$E/lm-evaluation-harness" OUTDIR="$STORE/followup_runs/$SET" LIMIT=2000 BATCH=16 \
     RUNGS=5 TASKS=_ro_mmlu,_ro_gsm8k CHAT=0 ATTN="$A" TOKENIZER="$BASE" \
-    bash "$RS/retention/run_rollm_eval.sh" "$mdl" "${nm}_proxy_lim" ) > "STORE/followupruns/SET/stdout_${nm}_proxy_lim.log" 2>&1
+    bash "$RS/retention/run_rollm_eval.sh" "$mdl" "${nm}_proxy_lim" ) > "$STORE/followup_runs/$SET/stdout_${nm}_proxy_lim.log" 2>&1
   mkdir -p "$OUT/academic/${nm}_proxy_lim"
   (cd "$STORE/followup_runs/$SET/${nm}_proxy_lim" && find . -name "results_*.json" -o -name "provenance_*.txt" \
      | while read -r f; do mkdir -p "$OUT/academic/${nm}_proxy_lim/$(dirname "$f")"; cp -f "$f" "$OUT/academic/${nm}_proxy_lim/$f"; done)
@@ -134,7 +134,7 @@ for STEP in "$@"; do
       (cd "$RS" && "$E/train/bin/python" "$TRAINER" --config "$CFGPATH" \
          --data "$MIX" --val-data "$VAL" \
          --output "$ADIR" --run-name "$NAME" --seed "$SEED" --base-model "$BASE") \
-         > "OUT/trainlogs/NAME.log" 2>&1
+         > "$OUT/train_logs/$NAME.log" 2>&1
     fi
     "$E/train/bin/python" - "$ADIR/final" "$OUT/train_logs/${NAME}.adapter.json" <<'PY'
 import hashlib, json, pathlib, sys
@@ -183,7 +183,7 @@ PY
     if [ -z "$(find "$R" -name 'results_*.json' 2>/dev/null)" ]; then
       ( export PATH="$E/rollm/bin:$PATH" HF_DATASETS_CACHE=/tmp/bm_hf_home/datasets TORCHDYNAMO_DISABLE=1 NLTK_DATA=$E/nltk_data
         cd "$E/lm-evaluation-harness" && python -m lm_eval --model hf \
-          --model_args "pretrained=$MODEL,dtype=bfloat16,tokenizer=BASEA" \
+          --model_args "pretrained=$MODEL,dtype=bfloat16,tokenizer=$BASE$A" \
           --tasks leaderboard_ifeval --apply_chat_template --batch_size 16 --device cuda:0 \
           --seed 1234 --output_path "$R" --log_samples ) > "$R/log.txt" 2>&1
     fi

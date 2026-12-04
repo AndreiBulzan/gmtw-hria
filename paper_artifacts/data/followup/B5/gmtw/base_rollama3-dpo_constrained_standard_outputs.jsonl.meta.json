@@ -1,0 +1,11 @@
+{
+ "model": "/mnt/bmorariu/models/OpenLLM-Ro__RoLlama3-8b-Instruct-DPO-2025-04-23@466399be2655c03a2e0da485a50b00e00db73048",
+ "decoding": "greedy + vLLM structured_outputs json (xgrammar)",
+ "schema_file": "/usr2/bmorariu/workspace/gmtw-hria/results/followup/B5/schemas_standard.json",
+ "chat_template_sha256": "ba03a121d097859c7b5b9cd03af99aafe95275210d2876f642ad9929a150f122",
+ "tokenizer_sha256": "a8a36fa7e751c1b6bdb16e62fd94fa275e9732e98806205b766eb833f4889cc2",
+ "vllm": "0.24.0",
+ "max_tokens": 4096,
+ "n": 500
+}
+

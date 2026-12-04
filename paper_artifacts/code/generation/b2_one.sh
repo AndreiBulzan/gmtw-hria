@@ -11,7 +11,7 @@ set -euo pipefail
 : "${GPU:?set GPU}"
 TAG="$1"; MODE="$2"
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/../../.." && pwd)"
-RS="$REPO/repair_study"; E=/data/workspace/bmorariu/followup_envs; M=/mnt/DE01/Groundtruth/bmorariu/models
+RS="$REPO/repair_study"; E=/data/workspace/bmorariu/followup_envs; M=/mnt/bmorariu/models
 export CUDA_VISIBLE_DEVICES="$GPU" HF_HOME=/tmp/bm_hf_home VLLM_USE_FLASHINFER_SAMPLER=0 TOKENIZERS_PARALLELISM=false
 case "$TAG" in
   llama31-parent)  MODEL=$M/meta-llama__Llama-3.1-8B-Instruct@0e9e39f249a16976918f6564b8830bc894c89659 ;;
@@ -29,7 +29,7 @@ for spec in "standard:v0_DE_test.jsonl:ro en de" "adversarial:hard.jsonl:ro en";
       echo "[$(date -Is)] $N generate"
       (cd "$REPO" && "$E/gpu/bin/python" scripts/run_vllm_batch.py "$RS/rescoring/inputs/$inst" \
          --model-path "$MODEL" --language "$lang" --template-mode "$MODE" --output "$O" \
-         --max-tokens 4096 --align-stop-token --gpu-memory-utilization 0.85 --seed 0) > "OUT/gmtw/N.log" 2>&1
+         --max-tokens 4096 --align-stop-token --gpu-memory-utilization 0.85 --seed 0) > "$OUT/gmtw/$N.log" 2>&1
     fi
     if [ ! -f "$OUT/rescored/$N/summary.json" ]; then
       rm -rf "$OUT/rescored/$N"

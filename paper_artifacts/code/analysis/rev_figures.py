@@ -133,7 +133,7 @@ def fig3():
         lo, hi = ci(e["d_prompt_strict_ci"])
         axes[2].errorbar(d, y, xerr=[[d - lo], [hi - d]], fmt="D", color=GREY, ms=5, capsize=3)
     axes[0].set_title("GMTW-Ro joint success", fontsize=10)
-    axes[0].set_xlabel(r"J (points), 95% CI")
+    axes[0].set_xlabel(r"$\Delta J$ (points), 95% CI")
     axes[1].set_title("Romanian academic suite", fontsize=10)
     axes[1].set_xlabel("Change (points), seed range")
     axes[2].set_title("IFEval (English), prompt strict", fontsize=10)

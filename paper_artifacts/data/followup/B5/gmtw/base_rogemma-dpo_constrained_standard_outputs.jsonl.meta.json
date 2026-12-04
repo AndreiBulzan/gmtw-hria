@@ -1,0 +1,11 @@
+{
+ "model": "/mnt/bmorariu/models/OpenLLM-Ro__RoGemma-7b-Instruct-DPO@de304fdd261f0c329f7d86eb56ab3a99f3b7c778",
+ "decoding": "greedy + vLLM structured_outputs json (xgrammar)",
+ "schema_file": "/usr2/bmorariu/workspace/gmtw-hria/results/followup/B5/schemas_standard.json",
+ "chat_template_sha256": "e76222d313fcd2948b0f9f3b0f10b04c498d0ca1b905055e42ff0fc4eacb6ad1",
+ "tokenizer_sha256": "feaf94c1382b6eb650620b5128f31005ce6a75856b07f9650a9a7717ca5d8622",
+ "vllm": "0.24.0",
+ "max_tokens": 4096,
+ "n": 500
+}
+

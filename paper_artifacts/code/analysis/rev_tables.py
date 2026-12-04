@@ -58,7 +58,7 @@ def pct(x, nd=1):
 def p_fmt(p):
     p = float(p)
     if p < 0.001:
-        return "<0.001"
+        return "$<$0.001"
     return f"{p:.3f}"
 
 
@@ -155,7 +155,7 @@ def t_did(src, fam, name):
     for r in rows(src):
         if r["family"] != fam:
             continue
-        out.append(f"{r['contrast'].split(' vs ')[0]} & EN-RO vs parent & T & ${float(r['delta']):+.3f}$\\,\\ci{{{float(r['ci_lo']):+.3f}}}{{{float(r['ci_hi']):+.3f}}} & sign-flip & {p_fmt(r['holm_p'])} \\\\")
+        out.append(f"{r['contrast'].split(' vs ')[0]} & EN$-$RO vs parent & $T$ & ${float(r['delta']):+.3f}$\\,\\ci{{{float(r['ci_lo']):+.3f}}}{{{float(r['ci_hi']):+.3f}}} & sign-flip & {p_fmt(r['holm_p'])} \\\\")
     write(name, out)
 
 
@@ -315,7 +315,7 @@ def t_arch_contrasts():
             continue
         lang = r["lang"].upper() + (" adv." if r["split"] == "adversarial" else "")
         scale, nd = (1, 3) if r["metric"] == "T" else (100, 1)
-        out.append(" & ".join([r["contrast"].split(" - ")[0], lang, {"T": "T", "R0": "R0", "J": "J"}[r["metric"]],
+        out.append(" & ".join([r["contrast"].split(" - ")[0], lang, {"T": "$T$", "R0": "$R_0$", "J": "$J$"}[r["metric"]],
                                f"${scale * float(r['delta']):+.{nd}f}$\\,\\ci{{{scale * float(r['ci_lo']):+.{nd}f}}}{{{scale * float(r['ci_hi']):+.{nd}f}}}",
                                r["test"], p_fmt(r["holm_p"])]) + " \\\\")
     write("arch_contrasts", out)

@@ -1,0 +1,24 @@
+{
+ "model": "/mnt/bmorariu/models/OpenLLM-Ro__RoGemma2-9b-Instruct-2025-04-23@7236b92997983de8d8225ab59f5e7425e79bde0c",
+ "revision": null,
+ "tokenizer": "/mnt/bmorariu/models/OpenLLM-Ro__RoGemma2-9b-Instruct-2025-04-23@7236b92997983de8d8225ab59f5e7425e79bde0c",
+ "tokenizer_sha256": "feaf94c1382b6eb650620b5128f31005ce6a75856b07f9650a9a7717ca5d8622",
+ "template_mode": "native",
+ "template_from": null,
+ "template_from_revision": null,
+ "chat_template_sha256": "ecd6ae513fe103f0eb62e8ab5bfa8d0fe45c1074fa398b089c93a7e70c15cfd6",
+ "prompt_input": "token_ids",
+ "max_tokens": 4096,
+ "seed": 0,
+ "dtype": "bfloat16",
+ "vllm": "0.24.0",
+ "transformers": "5.20.2",
+ "stop_token_ids": [
+  107
+ ],
+ "n": 300,
+ "bos_count_hist": {
+  "1": 300
+ }
+}
+

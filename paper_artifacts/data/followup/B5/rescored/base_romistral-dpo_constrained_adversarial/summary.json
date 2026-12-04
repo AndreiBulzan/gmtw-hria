@@ -1,0 +1,96 @@
+{
+  "n": 240,
+  "T": {
+    "mean": 0.5905241402116402,
+    "low": 0.5496462053571429,
+    "high": 0.6286031746031746
+  },
+  "raw_ok": {
+    "mean": 0.8666666666666667,
+    "low": 0.8208333333333333,
+    "high": 0.9083333333333333
+  },
+  "normalized_ok": {
+    "mean": 0.8666666666666667,
+    "low": 0.8208333333333333,
+    "high": 0.9083333333333333
+  },
+  "recovered": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0
+  },
+  "schema": {
+    "mean": 0.8833333333333333,
+    "low": 0.8416666666666667,
+    "high": 0.9208333333333333
+  },
+  "joint": {
+    "mean": 0.025,
+    "low": 0.008333333333333333,
+    "high": 0.04583333333333333
+  },
+  "QA_n": 50,
+  "QA": {
+    "mean": 0.02,
+    "low": 0.0,
+    "high": 0.06
+  },
+  "families": {
+    "travel": {
+      "n": 99,
+      "T": 0.7684143017476351,
+      "joint": 0.010101010101010102
+    },
+    "schedule": {
+      "n": 75,
+      "T": 0.712925925925926,
+      "joint": 0.04
+    },
+    "fact": {
+      "n": 50,
+      "T": 0.02,
+      "joint": 0.02
+    },
+    "recipe": {
+      "n": 16,
+      "T": 0.6989583333333333,
+      "joint": 0.0625
+    }
+  },
+  "parse_stage_counts": {
+    "raw": 208,
+    "repaired": 32
+  },
+  "split": "adversarial",
+  "label": "base_romistral-dpo_constrained_adversarial",
+  "input_file": "/data/workspace/bmorariu/gmtw-hria/results/followup/B5/gmtw/base_romistral-dpo_constrained_adversarial_outputs.jsonl",
+  "input_sha256": "d6aa29e3df6b903de35799603e99f8b3a19eb5dcd72a88d75f81e38d0bb486b6",
+  "input_id_field": "instance_id",
+  "input_output_field": "output",
+  "input_records": 300,
+  "excluded_records_present": 60,
+  "input_run_metadata": {
+    "model": "/mnt/bmorariu/models/OpenLLM-Ro__RoMistral-7b-Instruct-DPO-2025-04-23@a4149942a6c450d895adaf2f5c1056b2678d1104",
+    "language": "ro",
+    "seed": 0
+  },
+  "scorer_sha256": "245d704aefb1a1d672644a32c13e8672f9e7d54917aea222fa4902285f084a25",
+  "cohort_manifest_sha256": "fb5778c6471c7797614fc4a7b563a2b92a9342e4061350a851e0eb12d2ade61e",
+  "world_file_sha256": "985205d4f89a68b13994f73a5454042fd4a10e6b3a527226aa4d8b12b3613dd6",
+  "versions": {
+    "numpy": "2.4.6",
+    "json-repair": "0.54.2"
+  },
+  "python": "3.13.17 | packaged by conda-forge | (main, Oct 22 2026, 10:19:54) [GCC 15.3.0]",
+  "bootstrap": {
+    "resamples": 5000,
+    "seed": 20240617,
+    "interval": "pointwise percentile 95%",
+    "scope": "tasks within this single saved run; no between-training-seed uncertainty"
+  },
+  "scale": "All summary means and bounds use 0-1, not percentages."
+}
+
+
+

@@ -6,7 +6,7 @@ set -euo pipefail
 : "${GPU:?set GPU}"
 KEY="$1"
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/../../.." && pwd)"
-RS="$REPO/repair_study"; E=/data/workspace/bmorariu/followup_envs; M=/mnt/DE01/Groundtruth/bmorariu/models
+RS="$REPO/repair_study"; E=/data/workspace/bmorariu/followup_envs; M=/mnt/bmorariu/models
 export CUDA_VISIBLE_DEVICES="$GPU" HF_HOME=/tmp/bm_hf_home VLLM_USE_FLASHINFER_SAMPLER=0 TOKENIZERS_PARALLELISM=false
 export VLLM_CACHE_ROOT=/tmp/bm_vllm_cache_$GPU TRITON_CACHE_DIR=/tmp/bm_triton_$GPU
 case "$KEY" in
