@@ -1,0 +1,59 @@
+{
+ "readers": [
+  "SB",
+  "BM"
+ ],
+ "items": 32,
+ "judgments": 292,
+ "by_judgment": {
+  "R0": {
+   "n_both_readers": 32,
+   "reader_agreement": 1.0,
+   "reader_kappa": 1.0,
+   "reader1_vs_evaluator": 1.0,
+   "reader2_vs_evaluator": 1.0,
+   "both_readers_agree_and_differ_from_evaluator": 0
+  },
+  "Rr": {
+   "n_both_readers": 32,
+   "reader_agreement": 1.0,
+   "reader_kappa": 1.0,
+   "reader1_vs_evaluator": 1.0,
+   "reader2_vs_evaluator": 1.0,
+   "both_readers_agree_and_differ_from_evaluator": 0
+  },
+  "S": {
+   "n_both_readers": 32,
+   "reader_agreement": 0.969,
+   "reader_kappa": 0.871,
+   "reader1_vs_evaluator": 1.0,
+   "reader2_vs_evaluator": 0.969,
+   "both_readers_agree_and_differ_from_evaluator": 0
+  },
+  "QA": {
+   "n_both_readers": 7,
+   "reader_agreement": 1.0,
+   "reader_kappa": 1.0,
+   "reader1_vs_evaluator": 0.875,
+   "reader2_vs_evaluator": 1.0,
+   "both_readers_agree_and_differ_from_evaluator": 0
+  },
+  "J": {
+   "n_both_readers": 30,
+   "reader_agreement": 1.0,
+   "reader_kappa": 1.0,
+   "reader1_vs_evaluator": 0.903,
+   "reader2_vs_evaluator": 0.933,
+   "both_readers_agree_and_differ_from_evaluator": 2
+  },
+  "requirement": {
+   "n_both_readers": 155,
+   "reader_agreement": 0.968,
+   "reader_kappa": 0.909,
+   "reader1_vs_evaluator": 0.955,
+   "reader2_vs_evaluator": 0.935,
+   "both_readers_agree_and_differ_from_evaluator": 6
+  }
+ }
+}
+

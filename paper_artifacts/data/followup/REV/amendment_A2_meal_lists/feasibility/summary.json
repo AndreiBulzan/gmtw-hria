@@ -1,0 +1,79 @@
+{
+ "cap_per_world": 3000000,
+ "empirical_runs_scanned": 160,
+ "standard": {
+  "n": 438,
+  "witness": 438,
+  "exhausted_no_witness": [],
+  "cap_reached": [],
+  "empirical_J1": 419,
+  "by_family": {
+   "travel": {
+    "n": 120,
+    "witness": 120,
+    "exhausted": 0,
+    "cap": 0,
+    "empirical_J1": 110
+   },
+   "schedule": {
+    "n": 150,
+    "witness": 150,
+    "exhausted": 0,
+    "cap": 0,
+    "empirical_J1": 141
+   },
+   "fact": {
+    "n": 100,
+    "witness": 100,
+    "exhausted": 0,
+    "cap": 0,
+    "empirical_J1": 100
+   },
+   "recipe": {
+    "n": 68,
+    "witness": 68,
+    "exhausted": 0,
+    "cap": 0,
+    "empirical_J1": 68
+   }
+  }
+ },
+ "adversarial": {
+  "n": 240,
+  "witness": 240,
+  "exhausted_no_witness": [],
+  "cap_reached": [],
+  "empirical_J1": 183,
+  "by_family": {
+   "recipe": {
+    "n": 16,
+    "witness": 16,
+    "exhausted": 0,
+    "cap": 0,
+    "empirical_J1": 12
+   },
+   "schedule": {
+    "n": 75,
+    "witness": 75,
+    "exhausted": 0,
+    "cap": 0,
+    "empirical_J1": 51
+   },
+   "fact": {
+    "n": 50,
+    "witness": 50,
+    "exhausted": 0,
+    "cap": 0,
+    "empirical_J1": 50
+   },
+   "travel": {
+    "n": 99,
+    "witness": 99,
+    "exhausted": 0,
+    "cap": 0,
+    "empirical_J1": 70
+   }
+  }
+ }
+}
+

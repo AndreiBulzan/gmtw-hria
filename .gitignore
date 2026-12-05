@@ -40,6 +40,8 @@ env/
 
 # Model outputs and metrics (keep only benchmark datasets)
 results/
+!paper_artifacts/results/
+!paper_artifacts/results/**
 metrics/
 data/outputs_*.jsonl
 data/metrics_*.jsonl
@@ -60,6 +62,7 @@ detailed_metrics.jsonl
 docs/
 !docs/GMTW_Ro_Technical_Specification.md
 *.tex
+!paper_artifacts/results/**/*.tex
 scripts/generate_figure*.py
 
 # HuggingFace cache

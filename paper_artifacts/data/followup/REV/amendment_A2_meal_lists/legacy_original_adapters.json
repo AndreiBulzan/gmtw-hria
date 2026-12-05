@@ -1,0 +1,119 @@
+{
+ "amendment": "A2-recipe-dish-listed-for-its-meal",
+ "split": "standard",
+ "original_adapters": {
+  "RoLlama3.1-8B-DPO": {
+   "J_before": 0.5624,
+   "J_after": 0.5502,
+   "tasks_changed": [
+    0,
+    9,
+    7
+   ]
+  },
+  "RoGemma2-9B-DPO": {
+   "J_before": 0.6476,
+   "J_after": 0.6393,
+   "tasks_changed": [
+    2,
+    3,
+    6
+   ]
+  },
+  "RoGemma2-9B-SFT": {
+   "J_before": 0.6575,
+   "J_after": 0.656,
+   "tasks_changed": [
+    0,
+    1,
+    1
+   ]
+  },
+  "RoLlama3-8B-DPO": {
+   "J_before": 0.5046,
+   "J_after": 0.5038,
+   "tasks_changed": [
+    0,
+    1,
+    0
+   ]
+  },
+  "RoMistral-7B-DPO": {
+   "J_before": 0.5457,
+   "J_after": 0.5434,
+   "tasks_changed": [
+    1,
+    1,
+    1
+   ]
+  },
+  "RoMistral-7B-SFT": {
+   "J_before": 0.5723,
+   "J_after": 0.57,
+   "tasks_changed": [
+    2,
+    0,
+    1
+   ]
+  },
+  "RoLlama2-7B-Inst": {
+   "J_before": 0.4041,
+   "J_after": 0.3645,
+   "tasks_changed": [
+    15,
+    15,
+    22
+   ]
+  },
+  "RoGemma-7B-DPO": {
+   "J_before": 0.4581,
+   "J_after": 0.4429,
+   "tasks_changed": [
+    4,
+    6,
+    10
+   ]
+  }
+ },
+ "ablations_rollama31": {
+  "no-a": {
+   "J_before": 0.5852,
+   "J_after": 0.5784,
+   "tasks_changed": [
+    5,
+    2,
+    2
+   ]
+  },
+  "no-b": {
+   "J_before": 0.5715,
+   "J_after": 0.5594,
+   "tasks_changed": [
+    3,
+    10,
+    3
+   ]
+  },
+  "no-c": {
+   "J_before": 0.5563,
+   "J_after": 0.5556,
+   "tasks_changed": [
+    0,
+    1,
+    0
+   ]
+  },
+  "ro-only": {
+   "J_before": 0.5677,
+   "J_after": 0.5632,
+   "tasks_changed": [
+    4,
+    0,
+    2
+   ]
+  }
+ }
+}
+
+
+

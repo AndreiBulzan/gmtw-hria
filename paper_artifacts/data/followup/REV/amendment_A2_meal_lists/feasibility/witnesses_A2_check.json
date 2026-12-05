@@ -1,0 +1,17 @@
+{
+ "standard": {
+  "witnesses": 438,
+  "failing_under_A2": [],
+  "worlds_no_longer_solved_by_a_stored_response": []
+ },
+ "adversarial": {
+  "witnesses": 240,
+  "failing_under_A2": [],
+  "worlds_no_longer_solved_by_a_stored_response": [
+   "recipe_hard_010320"
+  ]
+ }
+}
+
+
+
